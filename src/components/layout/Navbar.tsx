@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 
 export default function Navbar() {
@@ -72,32 +73,23 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            {/* Sunburst Icon */}
-            <div className="relative w-8 h-8 flex items-center justify-center">
-              <svg
-                viewBox="0 0 32 32"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                className="w-8 h-8 text-[#f7931e] group-hover:rotate-12 transition-transform duration-300"
-              >
-                {/* 12 radial sunburst rays */}
-                <line x1="16" y1="2" x2="16" y2="7" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <line x1="16" y1="25" x2="16" y2="30" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <line x1="2" y1="16" x2="7" y2="16" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <line x1="25" y1="16" x2="30" y2="16" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <line x1="6.1" y1="6.1" x2="9.6" y2="9.6" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <line x1="22.4" y1="22.4" x2="25.9" y2="25.9" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <line x1="6.1" y1="25.9" x2="9.6" y2="22.4" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <line x1="22.4" y1="9.6" x2="25.9" y2="6.1" stroke="#f7931e" strokeWidth="2.2" strokeLinecap="round" />
-                <circle cx="16" cy="16" r="3.2" fill="#f7931e" />
-              </svg>
+            {/* Brand Logo */}
+            <div className="relative w-10 h-10 rounded-xl overflow-hidden shadow-xs border border-slate-200/80 shrink-0">
+              <Image
+                src="/Logo.jpg"
+                alt="MK Logo"
+                fill
+                sizes="40px"
+                priority
+                className="object-cover group-hover:scale-105 transition-transform duration-200"
+              />
             </div>
 
             {/* Typography */}
             <div className="flex flex-col leading-none">
               <div className="flex items-baseline gap-0.5">
                 <span className="text-xl sm:text-2xl font-black tracking-tight text-[#112437]">
-                  LEGALEASE
+                  M&K SEED
                 </span>
                 <span className="text-xs font-semibold text-[#f7931e]">®</span>
               </div>

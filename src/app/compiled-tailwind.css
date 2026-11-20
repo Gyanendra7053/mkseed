@@ -2148,10 +2148,6 @@
     --tw-duration: 200ms;
     transition-duration: 200ms;
   }
-  .duration-300 {
-    --tw-duration: 300ms;
-    transition-duration: 300ms;
-  }
   .select-none {
     -webkit-user-select: none;
     user-select: none;
@@ -2174,9 +2170,6 @@
       --tw-scale-y: 105%;
       --tw-scale-z: 105%;
       scale: var(--tw-scale-x) var(--tw-scale-y);
-    }
-    .group-hover\:rotate-12:is(:where(.group):hover *) {
-      rotate: 12deg;
     }
     .group-hover\:bg-orange-50\/50:is(:where(.group):hover *) {
       background-color: color-mix(in srgb, oklch(98% 0.016 73.684) 50%, transparent);
