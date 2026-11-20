@@ -69,7 +69,7 @@ export default function Footer() {
                   />
                 </svg>
                 <span className="text-slate-300 leading-snug">
-                  127 S. Main Street #10,<br />Plymouth, MI 48170
+                  100 Innovation Boulevard, Suite 500,<br />New York, NY 10001
                 </span>
               </div>
 
@@ -89,10 +89,10 @@ export default function Footer() {
                   />
                 </svg>
                 <a
-                  href="tel:+18665346177"
+                  href="tel:+15550192834"
                   className="text-slate-300 hover:text-[#f7941d] transition-colors"
                 >
-                  +1(866)534-6177
+                  +1 (555) 019-2834
                 </a>
               </div>
 
@@ -112,10 +112,10 @@ export default function Footer() {
                   />
                 </svg>
                 <a
-                  href="mailto:contact@legaleasesolutions.com"
+                  href="mailto:contact@example.com"
                   className="text-slate-300 hover:text-[#f7941d] transition-colors"
                 >
-                  contact@legaleasesolutions.com
+                  contact@example.com
                 </a>
               </div>
             </div>
@@ -374,9 +374,7 @@ export default function Footer() {
               <div className="flex items-center gap-3.5">
                 {/* LinkedIn */}
                 <a
-                  href="https://www.linkedin.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#linkedin"
                   className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#0077b5] text-slate-300 hover:text-white flex items-center justify-center transition-colors shadow-sm"
                   aria-label="LinkedIn"
                 >
@@ -387,9 +385,7 @@ export default function Footer() {
 
                 {/* YouTube */}
                 <a
-                  href="https://www.youtube.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#youtube"
                   className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#ff0000] text-slate-300 hover:text-white flex items-center justify-center transition-colors shadow-sm"
                   aria-label="YouTube"
                 >
@@ -400,9 +396,7 @@ export default function Footer() {
 
                 {/* X (formerly Twitter) */}
                 <a
-                  href="https://twitter.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#twitter"
                   className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors shadow-sm"
                   aria-label="X (Twitter)"
                 >
