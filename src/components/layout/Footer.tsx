@@ -261,7 +261,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link href="#life" className="text-slate-300 hover:text-[#f7941d] transition-colors">
-                    Life at LegalEase Solutions
+                    Life at Mk Seed Solutions
                   </Link>
                 </li>
               </ul>
@@ -405,7 +405,7 @@ export default function Footer() {
 
         {/* Bottom Copyright Bar */}
         <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
-          <p>© 2026 LegalEase Solutions. All rights reserved.</p>
+          <p>© 2026 Mk Seed Solutions. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link href="#privacy" className="hover:text-slate-200 transition-colors">
               Privacy Policy

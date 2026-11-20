@@ -15,7 +15,7 @@ export default function Navbar() {
       href: "#who-we-are",
       hasDropdown: true,
       items: [
-        { label: "About LegalEase", href: "#about" },
+        { label: "About Mk Seed", href: "#about" },
         { label: "Leadership Team", href: "#leadership" },
         { label: "Our Approach", href: "#approach" },
         { label: "Why Choose Us", href: "#why-us" },

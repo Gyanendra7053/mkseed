@@ -53,7 +53,7 @@ export default function Hero() {
 
             {/* Subtitle / Description */}
             <p className="mt-6 text-base sm:text-[17px] leading-[1.68] text-[#c7dded] max-w-2xl font-normal">
-              LegalEase Solutions handles high-volume, time-intensive legal work
+              Mk Seed Solutions handles high-volume, time-intensive legal work
               across the contract lifecycle, legal operations, litigation, and
               legal technology implementation. We help in-house legal teams improve
               turnaround, control costs, and free up legal capacity for higher-value

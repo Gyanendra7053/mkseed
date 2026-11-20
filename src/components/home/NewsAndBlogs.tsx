@@ -5,7 +5,7 @@ export default function NewsAndBlogs() {
     {
       category: "NEWS",
       title:
-        "LegalEase Solutions Wins Contract Management Solution Provider of the Year at 2026 LegalTech Breakthrough Awards",
+        "Mk Seed Solutions Wins Contract Management Solution Provider of the Year at 2026 LegalTech Breakthrough Awards",
       date: "November 17, 2026",
       href: "#award-2026",
       thumbnail: (
@@ -22,7 +22,7 @@ export default function NewsAndBlogs() {
               <path d="M16 2v5m0 18v5M2 16h5m18 0h5M6 6l3.5 3.5m13 13L26 26M6 26l3.5-3.5m13-13L26 6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
             </svg>
             <span className="text-[10px] font-black text-white tracking-widest uppercase">
-              LEGALEASE
+              MK SEED
             </span>
           </div>
 
@@ -56,7 +56,7 @@ export default function NewsAndBlogs() {
     {
       category: "NEWS",
       title:
-        "LegalEase Solutions named a 2026 Inc. Power Partner in Legal Services",
+        "Mk Seed Solutions named a 2026 Inc. Power Partner in Legal Services",
       date: "October 21, 2026",
       href: "#inc-power-partner",
       thumbnail: (
@@ -73,7 +73,7 @@ export default function NewsAndBlogs() {
               <path d="M16 2v5m0 18v5M2 16h5m18 0h5M6 6l3.5 3.5m13 13L26 26M6 26l3.5-3.5m13-13L26 6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
             </svg>
             <span className="text-[10px] font-black text-white tracking-widest uppercase">
-              LEGALEASE
+              MK SEED
             </span>
           </div>
 

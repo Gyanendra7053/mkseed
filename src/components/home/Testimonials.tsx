@@ -2,17 +2,17 @@ export default function Testimonials() {
   const testimonials = [
     {
       quote:
-        "LegalEase Solutions has been an invaluable partner in managing our contract review process. Their attention to detail and turnaround time exceeded our expectations consistently.",
+        "Mk Seed Solutions has been an invaluable partner in managing our contract review process. Their attention to detail and turnaround time exceeded our expectations consistently.",
       author: "General Counsel, Fortune 500 Healthcare Company, New York",
     },
     {
       quote:
-        "The team at LegalEase Solutions brought a level of expertise and efficiency that transformed our legal operations. Their scalable model fit perfectly with our growing needs.",
+        "The team at Mk Seed Solutions brought a level of expertise and efficiency that transformed our legal operations. Their scalable model fit perfectly with our growing needs.",
       author: "VP Legal Operations, Leading SaaS Company, San Francisco",
     },
     {
       quote:
-        "Working with LegalEase Solutions allowed us to reduce our outside counsel spend significantly while maintaining the highest quality standards across all deliverables.",
+        "Working with Mk Seed Solutions allowed us to reduce our outside counsel spend significantly while maintaining the highest quality standards across all deliverables.",
       author: "Chief Legal Officer, Global Financial Services Firm, Chicago",
     },
   ];
@@ -41,7 +41,7 @@ export default function Testimonials() {
           <div className="w-12 h-1 bg-[#f7941d] rounded-full mt-2 mb-4" />
 
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-white leading-[1.2]">
-            See how legal teams use LegalEase to improve speed, consistency, and delivery quality
+            See how legal teams use Mk Seed to improve speed, consistency, and delivery quality
           </h2>
         </div>
 

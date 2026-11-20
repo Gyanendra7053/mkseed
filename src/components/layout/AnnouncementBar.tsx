@@ -29,7 +29,7 @@ export default function AnnouncementBar() {
         {/* Sponsor announcement & link */}
         <div className="flex items-center gap-3">
           <span className="text-sky-100 font-normal tracking-wide text-xs">
-            LegalEase Solutions proudly sponsors ACG New York Middle Market Week 2026
+            Mk Seed Solutions proudly sponsors ACG New York Middle Market Week 2026
           </span>
           <Link
             href="#announcement"

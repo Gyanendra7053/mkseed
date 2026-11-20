@@ -5,9 +5,9 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "LegalEase Solutions | A Legal Solutions Provider Combining AI & Attorney Oversight",
+  title: "Mk Seed Solutions | A Legal Solutions Provider Combining AI & Attorney Oversight",
   description:
-    "LegalEase Solutions handles high-volume, time-intensive legal work across the contract lifecycle, legal operations, litigation, and legal technology implementation. Combining AI with attorney oversight.",
+    "Mk Seed Solutions handles high-volume, time-intensive legal work across the contract lifecycle, legal operations, litigation, and legal technology implementation. Combining AI with attorney oversight.",
 };
 
 export default function RootLayout({
