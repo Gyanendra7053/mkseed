@@ -5,9 +5,9 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "Mk Seed Solutions | A Legal Solutions Provider Combining AI & Attorney Oversight",
+  title: "M&K Seed Global | Professional Expertise. Global Delivery.",
   description:
-    "Mk Seed Solutions handles high-volume, time-intensive legal work across the contract lifecycle, legal operations, litigation, and legal technology implementation. Combining AI with attorney oversight.",
+    "A global delivery partner providing specialised legal and business support services with a focus on quality, efficiency and scale.",
 };
 
 export default function RootLayout({
@@ -17,7 +17,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="h-full antialiased scroll-smooth">
-      <body className="min-h-full flex flex-col font-sans text-slate-900 bg-white selection:bg-[#f7941d] selection:text-white">
+      <body className="min-h-full flex flex-col font-sans text-[#072533] bg-[#f7f4ed] selection:bg-[#8ee0f5] selection:text-[#072533]">
         <AnnouncementBar />
         <Navbar />
         <div className="flex-1">

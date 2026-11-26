@@ -1,4 +1,5 @@
 import Hero from "@/components/home/Hero";
+import OverviewServices from "@/components/home/OverviewServices";
 import Expect from "@/components/home/Expect";
 import Solution from "@/components/home/Solution";
 import Differentiators from "@/components/home/Differentiators";
@@ -11,31 +12,34 @@ import Faqs from "@/components/home/Faqs";
 export default function Home() {
   return (
     <main>
-      {/* 1. Hero Section with AI & Attorney oversight, trust badges, portrait & stats */}
+      {/* 1. Hero Section with modern architectural visual & 4 pillars */}
       <Hero />
 
-      {/* 2. Global Partners bar & What to Expect measurable metrics */}
+      {/* 2. About Us, Our Services & Conversation Banner */}
+      <OverviewServices />
+
+      {/* 3. Global Partners bar & What to Expect measurable metrics */}
       <Expect />
 
-      {/* 3. AI-Powered Legal Solutions Interactive Tabs */}
+      {/* 4. AI-Powered Legal Solutions Interactive Tabs */}
       <Solution />
 
-      {/* 4. Differentiators with Connected Workflow Diagram */}
+      {/* 5. Differentiators with Connected Workflow Diagram */}
       <Differentiators />
 
-      {/* 5. How We Help Alternating Central Spine Timeline */}
+      {/* 6. How We Help Alternating Central Spine Timeline */}
       <Help />
 
-      {/* 6. Legal Technology Ecosystem Partners */}
+      {/* 7. Legal Technology Ecosystem Partners */}
       <Partners />
 
-      {/* 7. Client Testimonials */}
+      {/* 8. Client Testimonials */}
       <Testimonials />
 
-      {/* 8. News & Blogs */}
+      {/* 9. News & Blogs */}
       <NewsAndBlogs />
 
-      {/* 9. FAQs Accordion */}
+      {/* 10. FAQs Accordion */}
       <Faqs />
     </main>
   );

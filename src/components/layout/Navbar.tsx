@@ -9,37 +9,16 @@ export default function Navbar() {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
   const navItems = [
-    { label: "Home", href: "/" },
+    { label: "About", href: "#about" },
     {
-      label: "Who we are",
-      href: "#who-we-are",
+      label: "Services",
+      href: "#services",
       hasDropdown: true,
       items: [
-        { label: "About Mk Seed", href: "#about" },
-        { label: "Leadership Team", href: "#leadership" },
-        { label: "Our Approach", href: "#approach" },
-        { label: "Why Choose Us", href: "#why-us" },
-      ],
-    },
-    {
-      label: "Solutions",
-      href: "#solutions",
-      hasDropdown: true,
-      items: [
-        { label: "Contract Lifecycle Management (CLM)", href: "#clm" },
-        { label: "Legal Operations & Transformation", href: "#legal-ops" },
-        { label: "Litigation Support & eDiscovery", href: "#litigation" },
-        { label: "Regulatory & Compliance", href: "#compliance" },
-      ],
-    },
-    {
-      label: "Products",
-      href: "#products",
-      hasDropdown: true,
-      items: [
-        { label: "Legal AI Assistants", href: "#ai-assistants" },
-        { label: "Contract Analytics & Intelligence", href: "#contract-analytics" },
-        { label: "Document Automation", href: "#document-automation" },
+        { label: "Contract Management", href: "#clm" },
+        { label: "Legal Operations", href: "#legal-ops" },
+        { label: "Compliance & Risk", href: "#compliance" },
+        { label: "Business Support", href: "#business-support" },
       ],
     },
     {
@@ -54,53 +33,44 @@ export default function Navbar() {
       ],
     },
     {
-      label: "Resources",
-      href: "#resources",
+      label: "Insights",
+      href: "#insights",
       hasDropdown: true,
       items: [
         { label: "Case Studies", href: "#case-studies" },
         { label: "Whitepapers & Reports", href: "#whitepapers" },
         { label: "Insights & Blog", href: "#blog" },
-        { label: "Webinars & Events", href: "#webinars" },
       ],
     },
     { label: "Careers", href: "#careers" },
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-white border-b border-gray-100 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+    <header className="sticky top-0 z-40 bg-[#072533]/95 backdrop-blur-md border-b border-white/10 shadow-[0_4px_20px_rgba(0,0,0,0.15)] transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
             {/* Brand Logo */}
-            <div className="relative w-10 h-10 rounded-xl overflow-hidden shadow-xs border border-slate-200/80 shrink-0">
+            <div className="relative w-9 h-9 rounded-lg overflow-hidden shadow-xs border border-white/20 shrink-0">
               <Image
                 src="/Logo.jpg"
-                alt="MK Logo"
+                alt="M&K SEED Logo"
                 fill
-                sizes="40px"
+                sizes="36px"
                 priority
                 className="object-cover group-hover:scale-105 transition-transform duration-200"
               />
             </div>
 
             {/* Typography */}
-            <div className="flex flex-col leading-none">
-              <div className="flex items-baseline gap-0.5">
-                <span className="text-xl sm:text-2xl font-black tracking-tight text-[#112437]">
-                  M&K SEED
-                </span>
-                <span className="text-xs font-semibold text-[#f7931e]">®</span>
-              </div>
-              <span className="text-[9px] font-bold tracking-[0.22em] text-[#6b7c93] uppercase">
-                SOLUTIONS LLC
-              </span>
-            </div>
+            <span className="text-xl sm:text-[22px] font-black tracking-wider text-white">
+              M&amp;K SEED GLOBAL
+            </span>
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8">
+          <nav className="hidden lg:flex items-center space-x-7 xl:space-x-9">
             {navItems.map((item) => (
               <div
                 key={item.label}
@@ -110,16 +80,12 @@ export default function Navbar() {
               >
                 <Link
                   href={item.href}
-                  className={`flex items-center gap-1.5 text-[15px] font-medium transition-colors py-2 ${
-                    item.label === "Home"
-                      ? "text-[#112437] font-semibold"
-                      : "text-[#334155] hover:text-[#f7931e]"
-                  }`}
+                  className="flex items-center gap-1.5 text-[15px] font-medium text-slate-200 hover:text-[#8ee0f5] transition-colors py-2"
                 >
                   <span>{item.label}</span>
                   {item.hasDropdown && (
                     <svg
-                      className="w-3.5 h-3.5 text-gray-500 transition-transform group-hover:translate-y-0.5"
+                      className="w-3.5 h-3.5 text-slate-400 transition-transform group-hover:translate-y-0.5"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -132,12 +98,12 @@ export default function Navbar() {
 
                 {/* Dropdown Menu */}
                 {item.hasDropdown && activeDropdown === item.label && (
-                  <div className="absolute left-0 mt-1 w-64 rounded-xl bg-white p-2 shadow-xl ring-1 ring-black/5 z-50 animate-in fade-in slide-in-from-top-1 duration-150">
+                  <div className="absolute left-0 mt-1 w-64 rounded-xl bg-[#092f42] border border-white/15 p-2 shadow-2xl z-50 animate-in fade-in slide-in-from-top-1 duration-150 backdrop-blur-md">
                     {item.items?.map((subItem) => (
                       <Link
                         key={subItem.label}
                         href={subItem.href}
-                        className="block rounded-lg px-3.5 py-2.5 text-sm font-medium text-gray-700 hover:bg-[#fff6ea] hover:text-[#f7931e] transition-colors"
+                        className="block rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-[#8ee0f5] transition-colors"
                       >
                         {subItem.label}
                       </Link>
@@ -152,9 +118,10 @@ export default function Navbar() {
           <div className="hidden sm:flex items-center">
             <Link
               href="#contact"
-              className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-[#f7931e] hover:bg-[#e08212] text-white text-sm font-semibold tracking-wide shadow-sm hover:shadow-md transition-all active:scale-[0.98]"
+              className="inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-full bg-[#8ee0f5] hover:bg-[#a6eaf9] text-[#072533] text-sm font-bold tracking-wide shadow-sm hover:shadow-cyan-500/20 transition-all active:scale-[0.98]"
             >
-              Contact us
+              <span>Contact Us</span>
+              <span className="text-base leading-none">→</span>
             </Link>
           </div>
 
@@ -162,14 +129,14 @@ export default function Navbar() {
           <div className="flex lg:hidden items-center gap-3">
             <Link
               href="#contact"
-              className="sm:hidden px-4 py-2 rounded-full bg-[#f7931e] text-white text-xs font-semibold"
+              className="sm:hidden px-4 py-2 rounded-full bg-[#8ee0f5] text-[#072533] text-xs font-bold"
             >
               Contact
             </Link>
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-100 focus:outline-none"
+              className="p-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 focus:outline-none"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? (
@@ -188,16 +155,16 @@ export default function Navbar() {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-gray-100 bg-white px-4 pt-3 pb-6 space-y-2 shadow-lg">
+        <div className="lg:hidden border-t border-white/10 bg-[#072533] px-4 pt-3 pb-6 space-y-2 shadow-2xl">
           {navItems.map((item) => (
-            <div key={item.label} className="border-b border-gray-50 pb-2">
+            <div key={item.label} className="border-b border-white/10 pb-2">
               <Link
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between text-base font-medium text-gray-800 py-2"
+                className="flex items-center justify-between text-base font-medium text-slate-200 py-2"
               >
                 <span>{item.label}</span>
-                {item.hasDropdown && <span className="text-xs text-gray-400">▾</span>}
+                {item.hasDropdown && <span className="text-xs text-slate-400">▾</span>}
               </Link>
               {item.hasDropdown && (
                 <div className="pl-4 space-y-1.5 mt-1">
@@ -206,7 +173,7 @@ export default function Navbar() {
                       key={sub.label}
                       href={sub.href}
                       onClick={() => setMobileMenuOpen(false)}
-                      className="block text-xs text-gray-600 hover:text-[#f7931e] py-1"
+                      className="block text-xs text-slate-300 hover:text-[#8ee0f5] py-1"
                     >
                       {sub.label}
                     </Link>
@@ -219,9 +186,9 @@ export default function Navbar() {
             <Link
               href="#contact"
               onClick={() => setMobileMenuOpen(false)}
-              className="block w-full text-center py-3 rounded-full bg-[#f7931e] text-white font-semibold text-sm"
+              className="block w-full text-center py-3 rounded-full bg-[#8ee0f5] text-[#072533] font-bold text-sm shadow-md"
             >
-              Contact us
+              Contact Us →
             </Link>
           </div>
         </div>

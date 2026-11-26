@@ -118,8 +118,8 @@ export default function Expect() {
       detail:
         "Measurable reduction compared to traditional outside counsel rates and manual internal processing.",
       icon: (
-        <div className="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-[#f7941d]">
-          <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+        <div className="w-12 h-12 rounded-xl bg-[#8ee0f5]/20 flex items-center justify-center text-[#072533]">
+          <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16z" opacity="0.25" />
             <path d="M11 6h2v6.59l2.29-2.3 1.42 1.42L12 16.41l-4.71-4.7 1.42-1.42L11 12.59V6z" />
             <path d="M6 18h12v2H6z" />
@@ -133,8 +133,8 @@ export default function Expect() {
       detail:
         "Accelerate cycle times on high-volume contracts, routine compliance, and litigation discovery.",
       icon: (
-        <div className="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-[#f7941d]">
-          <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+        <div className="w-12 h-12 rounded-xl bg-[#8ee0f5]/20 flex items-center justify-center text-[#072533]">
+          <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
             <path d="M7 2v11h3v9l7-12h-4l3-8H7z" />
             <path d="M2 6h3v2H2zm-1 5h4v2H1zm2 5h3v2H3z" />
           </svg>
@@ -147,8 +147,8 @@ export default function Expect() {
       detail:
         "Dual-tier quality checks ensure institutional defensibility, legal accuracy, and SLA adherence.",
       icon: (
-        <div className="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-[#f7941d]">
-          <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+        <div className="w-12 h-12 rounded-xl bg-[#8ee0f5]/20 flex items-center justify-center text-[#072533]">
+          <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 2a7 7 0 100 14 7 7 0 000-14zm0 12a5 5 0 110-10 5 5 0 010 10z" />
             <path d="M11.5 5h1v4.5l3 1.8-.5.8-3.5-2.1V5z" />
             <path d="M4 22v-1.5c0-2 3.5-3 8-3s8 1 8 3V22H4z" opacity="0.3" />
@@ -163,8 +163,8 @@ export default function Expect() {
       detail:
         "Standardized legal outputs enforced across corporate playbooks, clause libraries, and risk rubrics.",
       icon: (
-        <div className="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-[#f7941d]">
-          <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+        <div className="w-12 h-12 rounded-xl bg-[#8ee0f5]/20 flex items-center justify-center text-[#072533]">
+          <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 4V1L8 5l4 4V6a6 6 0 11-6 6H4a8 8 0 108-8z" />
             <path d="M10.5 12.5l-1.5-1.5-1.4 1.4 2.9 2.9 5.5-5.5-1.4-1.4z" />
           </svg>
@@ -174,11 +174,11 @@ export default function Expect() {
   ];
 
   return (
-    <section className="bg-white">
+    <section className="bg-[#f7f4ed]">
       {/* 1. Logos Banner: Seamless Horizontal Moving Marquee */}
-      <div className="bg-[#f8f9fa] border-y border-gray-100 py-12 sm:py-14 overflow-hidden">
+      <div className="bg-[#eeeae0] border-y border-[#e2ddd0] py-12 sm:py-14 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#112437] tracking-tight">
+          <h2 className="text-xl sm:text-2xl font-bold text-[#072533] tracking-tight">
             A trusted legal partner to global companies for 20+ years
           </h2>
         </div>
@@ -237,13 +237,13 @@ export default function Expect() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Eyebrow & Headline */}
           <div className="max-w-4xl mb-14">
-            <span className="text-sm sm:text-[15px] font-bold text-gray-700 tracking-wide block">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block">
               What to expect
             </span>
-            {/* Orange underline bar */}
-            <div className="w-12 h-1 bg-[#f7941d] rounded-full mt-2 mb-4" />
+            {/* Cyan underline bar */}
+            <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mt-2 mb-4" />
 
-            <h3 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#0f172a] leading-[1.2]">
+            <h3 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#072533] leading-[1.2]">
               Measurable improvements in legal cost, speed, capacity, and consistency
             </h3>
           </div>
@@ -253,20 +253,20 @@ export default function Expect() {
             {metrics.map((item) => (
               <div
                 key={item.value}
-                className="bg-white rounded-2xl p-7 border border-gray-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between"
+                className="bg-white rounded-2xl p-7 border border-[#e8e4d8] shadow-xs hover:border-[#8ee0f5] hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between"
               >
                 <div>
                   {item.icon}
 
-                  <div className="text-4xl sm:text-[42px] font-black text-[#073c61] tracking-tight mt-5">
+                  <div className="text-4xl sm:text-[42px] font-black text-[#072533] tracking-tight mt-5">
                     {item.value}
                   </div>
 
-                  <div className="text-lg font-bold text-[#112437] mt-1.5">
+                  <div className="text-lg font-bold text-[#072533] mt-1.5">
                     {item.label}
                   </div>
 
-                  <p className="text-sm text-gray-500 mt-2.5 leading-relaxed font-normal">
+                  <p className="text-sm text-slate-600 mt-2.5 leading-relaxed font-normal">
                     {item.detail}
                   </p>
                 </div>

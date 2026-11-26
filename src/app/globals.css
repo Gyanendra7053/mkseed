@@ -2,13 +2,16 @@
 
 @layer base {
   :root {
-    --background: #ffffff;
-    --foreground: #0f172a;
-    --navy-primary: #063a5f;
-    --navy-dark: #04243b;
-    --navy-deep: #031c2e;
-    --orange-primary: #f7941d;
-    --orange-hover: #e08212;
+    --background: #f7f4ed;
+    --foreground: #072533;
+    --navy-primary: #072533;
+    --navy-dark: #051d28;
+    --navy-deep: #03141d;
+    --cyan-primary: #8ee0f5;
+    --cyan-hover: #72d6ed;
+    --cream-bg: #f7f4ed;
+    --cream-surface: #ffffff;
+    --cream-border: #e8e4d8;
   }
 
   body {

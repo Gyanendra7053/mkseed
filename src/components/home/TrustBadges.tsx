@@ -43,7 +43,7 @@ export default function TrustBadges() {
         <span className="text-[9px] font-black text-[#111827] leading-none">
           Inc. Power Partner
         </span>
-        <span className="text-[8px] font-bold text-[#f7941d] mt-0.5">
+        <span className="text-[8px] font-bold text-[#8ee0f5] mt-0.5">
           2026
         </span>
         <span className="text-[7.5px] font-semibold text-gray-500 leading-none">
@@ -72,7 +72,7 @@ export default function TrustBadges() {
         <span className="text-[6px] font-bold text-gray-200 uppercase leading-none mt-0.5">
           BREAKTHROUGH
         </span>
-        <span className="text-[7px] font-extrabold text-[#f7941d] leading-none mt-0.5">
+        <span className="text-[7px] font-extrabold text-[#8ee0f5] leading-none mt-0.5">
           AWARDS 2024
         </span>
         <span className="text-[5.5px] text-gray-300 leading-none mt-0.5">

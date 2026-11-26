@@ -103,18 +103,18 @@ export default function Solution() {
   const currentTab = tabs.find((t) => t.id === activeTab) || tabs[1];
 
   return (
-    <section className="bg-white py-20 sm:py-24 border-t border-gray-100">
+    <section className="bg-[#f7f4ed] py-20 sm:py-24 border-t border-[#e8e4d8]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Eyebrow & Underline */}
         <div className="mb-12">
-          <span className="text-sm sm:text-[15px] font-bold text-gray-700 tracking-wide block">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block">
             Solutions
           </span>
-          <div className="w-12 h-1 bg-[#f7941d] rounded-full mt-2 mb-4" />
+          <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mt-2 mb-4" />
 
           {/* Main Headline */}
-          <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#0f172a] leading-[1.2] max-w-5xl">
+          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#072533] leading-[1.2] max-w-5xl">
             AI-powered legal solutions across contracts, compliance, legal ops,
             and litigation workflows
           </h2>
@@ -131,11 +131,11 @@ export default function Solution() {
                 onClick={() => setActiveTab(tab.id)}
                 className={`flex-1 min-w-[220px] rounded-2xl px-5 py-4 flex items-center justify-center sm:justify-start gap-3 font-bold text-sm sm:text-[15px] transition-all duration-200 cursor-pointer shadow-sm text-left ${
                   isActive
-                    ? "bg-[#f7941d] text-white shadow-lg ring-2 ring-[#f7941d]/30"
-                    : "bg-[#073c61] text-white hover:bg-[#063454]"
+                    ? "bg-[#8ee0f5] text-[#072533] shadow-md ring-2 ring-[#8ee0f5]/40"
+                    : "bg-[#072533] text-white hover:bg-[#0b3345]"
                 }`}
               >
-                <span className={isActive ? "text-white" : "text-[#f7941d]"}>
+                <span className={isActive ? "text-[#072533]" : "text-[#8ee0f5]"}>
                   {tab.icon}
                 </span>
                 <span>{tab.label}</span>
@@ -145,20 +145,20 @@ export default function Solution() {
         </div>
 
         {/* Tab Content Big Card */}
-        <div className="bg-white border border-gray-200/90 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.03)] relative overflow-hidden">
+        <div className="bg-white border border-[#e8e4d8] rounded-3xl p-6 sm:p-10 lg:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.03)] relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             
             {/* Left Content Area (col-span-7) */}
             <div className="lg:col-span-7">
               {/* Category Header */}
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-full bg-orange-50 flex items-center justify-center text-[#f7941d]">
+                <div className="w-10 h-10 rounded-full bg-[#8ee0f5]/20 flex items-center justify-center text-[#072533]">
                   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6h-6z" />
                     <path d="M4 20h16v2H4z" />
                   </svg>
                 </div>
-                <h3 className="text-2xl sm:text-[26px] font-bold text-[#f7941d]">
+                <h3 className="text-2xl sm:text-[26px] font-bold text-[#072533]">
                   {currentTab.title}
                 </h3>
               </div>
@@ -173,7 +173,7 @@ export default function Solution() {
                 {currentTab.pills.map((pill) => (
                   <div
                     key={pill}
-                    className="bg-[#dcebf7] hover:bg-[#cbe2f3] text-[#073c61] font-semibold text-sm sm:text-[15px] px-6 py-3.5 rounded-full text-center transition-colors shadow-sm"
+                    className="bg-[#eaf7fb] hover:bg-[#d8f2f9] text-[#072533] font-semibold text-sm sm:text-[15px] px-6 py-3.5 rounded-full text-center transition-colors shadow-xs"
                   >
                     {pill}
                   </div>
@@ -186,40 +186,40 @@ export default function Solution() {
               
               {/* Decorative Floating Capsules & Elements */}
               <div
-                className="pointer-events-none absolute -top-4 right-8 w-24 h-7 rounded-full bg-[#f7941d] -rotate-35 opacity-85 shadow-md hidden sm:block"
+                className="pointer-events-none absolute -top-4 right-8 w-24 h-7 rounded-full bg-[#8ee0f5] -rotate-35 opacity-70 shadow-md hidden sm:block"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute bottom-6 left-6 w-20 h-6 rounded-full bg-[#073c61] -rotate-45 opacity-60 hidden sm:block"
+                className="pointer-events-none absolute bottom-6 left-6 w-20 h-6 rounded-full bg-[#072533] -rotate-45 opacity-40 hidden sm:block"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute top-12 left-4 w-9 h-9 rounded-full border-2 border-dashed border-[#f7941d] flex items-center justify-center opacity-75"
+                className="pointer-events-none absolute top-12 left-4 w-9 h-9 rounded-full border-2 border-dashed border-[#8ee0f5] flex items-center justify-center opacity-75"
                 aria-hidden="true"
               >
-                <div className="w-2.5 h-2.5 rounded-full bg-[#f7941d]" />
+                <div className="w-2.5 h-2.5 rounded-full bg-[#8ee0f5]" />
               </div>
 
               {/* High-Fidelity Operational Hub Graphic Card */}
-              <div className="relative w-full max-w-[380px] bg-gradient-to-br from-[#f8fafc] to-[#eef4fa] rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-lg">
+              <div className="relative w-full max-w-[380px] bg-gradient-to-br from-[#ffffff] to-[#f7f4ed] rounded-3xl p-6 sm:p-8 border border-[#e8e4d8] shadow-lg">
                 
                 <div className="flex items-center justify-between pb-5 border-b border-slate-200">
                   <div className="flex items-center gap-2">
-                    <div className="w-3 h-3 rounded-full bg-[#f7941d]" />
+                    <div className="w-3 h-3 rounded-full bg-[#8ee0f5]" />
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-700">
                       Operational Efficiency
                     </span>
                   </div>
-                  <span className="text-[11px] font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
+                  <span className="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-full border border-teal-200">
                     Live SLA
                   </span>
                 </div>
 
                 {/* Workflow Status Visualizer */}
                 <div className="my-6 space-y-3.5">
-                  <div className="bg-white p-3.5 rounded-xl border border-slate-100 shadow-sm flex items-center justify-between">
+                  <div className="bg-white p-3.5 rounded-xl border border-[#e8e4d8] shadow-xs flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
-                      <div className="w-7 h-7 rounded-lg bg-[#073c61]/10 flex items-center justify-center text-[#073c61] text-xs font-bold">
+                      <div className="w-7 h-7 rounded-lg bg-[#072533]/10 flex items-center justify-center text-[#072533] text-xs font-bold">
                         1
                       </div>
                       <span className="text-xs font-bold text-slate-800">
@@ -229,9 +229,9 @@ export default function Solution() {
                     <span className="text-[11px] text-slate-500 font-medium">99.8%</span>
                   </div>
 
-                  <div className="bg-white p-3.5 rounded-xl border border-slate-100 shadow-sm flex items-center justify-between">
+                  <div className="bg-white p-3.5 rounded-xl border border-[#e8e4d8] shadow-xs flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
-                      <div className="w-7 h-7 rounded-lg bg-[#f7941d]/15 flex items-center justify-center text-[#f7941d] text-xs font-bold">
+                      <div className="w-7 h-7 rounded-lg bg-[#8ee0f5]/30 flex items-center justify-center text-[#072533] text-xs font-bold">
                         2
                       </div>
                       <span className="text-xs font-bold text-slate-800">
@@ -241,7 +241,7 @@ export default function Solution() {
                     <span className="text-[11px] text-slate-500 font-medium">Active</span>
                   </div>
 
-                  <div className="bg-white p-3.5 rounded-xl border border-slate-100 shadow-sm flex items-center justify-between">
+                  <div className="bg-white p-3.5 rounded-xl border border-[#e8e4d8] shadow-xs flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <div className="w-7 h-7 rounded-lg bg-emerald-100 flex items-center justify-center text-emerald-700 text-xs font-bold">
                         ✓
@@ -254,24 +254,24 @@ export default function Solution() {
                   </div>
                 </div>
 
-                {/* Floating Metric Badges from Screenshot */}
+                {/* Floating Metric Badges */}
                 <div className="pt-2 flex items-center justify-between gap-3">
                   {/* Badge 1: 2x lower cost */}
-                  <div className="bg-[#073c61] text-white px-3.5 py-2 rounded-xl shadow-md flex items-center gap-1.5">
-                    <span className="text-xs font-black text-amber-300">
+                  <div className="bg-[#072533] text-white px-3.5 py-2 rounded-xl shadow-md flex items-center gap-1.5">
+                    <span className="text-xs font-black text-[#8ee0f5]">
                       {currentTab.stats[0].label.split(" ")[0]}
                     </span>
-                    <span className="text-[11px] font-semibold text-slate-100">
+                    <span className="text-[11px] font-semibold text-slate-200">
                       {currentTab.stats[0].label.split(" ").slice(1).join(" ")}
                     </span>
                   </div>
 
                   {/* Badge 2: 100% attorney oversight */}
-                  <div className="bg-[#073c61] text-white px-3.5 py-2 rounded-xl shadow-md flex items-center gap-1.5">
-                    <span className="text-xs font-black text-[#f7941d]">
+                  <div className="bg-[#072533] text-white px-3.5 py-2 rounded-xl shadow-md flex items-center gap-1.5">
+                    <span className="text-xs font-black text-[#8ee0f5]">
                       {currentTab.stats[1].label.split(" ")[0]}
                     </span>
-                    <span className="text-[11px] font-semibold text-slate-100">
+                    <span className="text-[11px] font-semibold text-slate-200">
                       {currentTab.stats[1].label.split(" ").slice(1).join(" ")}
                     </span>
                   </div>
