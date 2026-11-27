@@ -338,7 +338,7 @@ export default function Footer() {
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="#contact" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/contact" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
                     Contact us
                   </Link>
                 </li>

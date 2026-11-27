@@ -9,40 +9,41 @@ export default function Navbar() {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
   const navItems = [
-    { label: "About", href: "#about" },
+    { label: "Home", href: "/" },
+    { label: "About", href: "/#about" },
     {
       label: "Services",
-      href: "#services",
+      href: "/#services",
       hasDropdown: true,
       items: [
-        { label: "Contract Management", href: "#clm" },
-        { label: "Legal Operations", href: "#legal-ops" },
-        { label: "Compliance & Risk", href: "#compliance" },
-        { label: "Business Support", href: "#business-support" },
+        { label: "Contract Management", href: "/#clm" },
+        { label: "Legal Operations", href: "/#legal-ops" },
+        { label: "Compliance & Risk", href: "/#compliance" },
+        { label: "Business Support", href: "/#business-support" },
       ],
     },
     {
       label: "Industries",
-      href: "#industries",
+      href: "/#industries",
       hasDropdown: true,
       items: [
-        { label: "Banking & Financial Services", href: "#banking" },
-        { label: "Healthcare & Life Sciences", href: "#healthcare" },
-        { label: "Technology & Software", href: "#tech" },
-        { label: "Energy & Infrastructure", href: "#energy" },
+        { label: "Banking & Financial Services", href: "/#banking" },
+        { label: "Healthcare & Life Sciences", href: "/#healthcare" },
+        { label: "Technology & Software", href: "/#tech" },
+        { label: "Energy & Infrastructure", href: "/#energy" },
       ],
     },
     {
       label: "Insights",
-      href: "#insights",
+      href: "/#insights",
       hasDropdown: true,
       items: [
-        { label: "Case Studies", href: "#case-studies" },
-        { label: "Whitepapers & Reports", href: "#whitepapers" },
-        { label: "Insights & Blog", href: "#blog" },
+        { label: "Case Studies", href: "/#case-studies" },
+        { label: "Whitepapers & Reports", href: "/#whitepapers" },
+        { label: "Insights & Blog", href: "/#blog" },
       ],
     },
-    { label: "Careers", href: "#careers" },
+    { label: "Careers", href: "/#careers" },
   ];
 
   return (
@@ -117,21 +118,20 @@ export default function Navbar() {
           {/* Right Action Button */}
           <div className="hidden sm:flex items-center">
             <Link
-              href="#contact"
-              className="inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-full bg-[#8ee0f5] hover:bg-[#a6eaf9] text-[#072533] text-sm font-bold tracking-wide shadow-sm hover:shadow-cyan-500/20 transition-all active:scale-[0.98]"
+              href="/contact"
+              className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-[#f7941d] hover:bg-[#ea8714] text-slate-900 text-sm font-bold tracking-wide shadow-sm hover:shadow-orange-500/20 transition-all active:scale-[0.98]"
             >
-              <span>Contact Us</span>
-              <span className="text-base leading-none">→</span>
+              <span>Contact us</span>
             </Link>
           </div>
 
           {/* Mobile Menu Button */}
           <div className="flex lg:hidden items-center gap-3">
             <Link
-              href="#contact"
-              className="sm:hidden px-4 py-2 rounded-full bg-[#8ee0f5] text-[#072533] text-xs font-bold"
+              href="/contact"
+              className="sm:hidden px-4 py-2 rounded-full bg-[#f7941d] text-slate-900 text-xs font-bold"
             >
-              Contact
+              Contact us
             </Link>
             <button
               type="button"
@@ -184,11 +184,11 @@ export default function Navbar() {
           ))}
           <div className="pt-3">
             <Link
-              href="#contact"
+              href="/contact"
               onClick={() => setMobileMenuOpen(false)}
-              className="block w-full text-center py-3 rounded-full bg-[#8ee0f5] text-[#072533] font-bold text-sm shadow-md"
+              className="block w-full text-center py-3 rounded-full bg-[#f7941d] text-slate-900 font-bold text-sm shadow-md"
             >
-              Contact Us →
+              Contact us
             </Link>
           </div>
         </div>
