@@ -64,7 +64,7 @@ export default function ContactCareersBanner() {
             {/* CTA Button */}
             <div className="mt-8">
               <Link
-                href="/#careers"
+                href="/careers"
                 className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-2xl bg-[#ea580c] hover:bg-[#d94e07] text-white font-bold text-sm sm:text-[15px] shadow-lg shadow-orange-950/20 transition-all hover:scale-[1.02] active:scale-[0.98] group"
               >
                 <span>Check out open positions</span>
