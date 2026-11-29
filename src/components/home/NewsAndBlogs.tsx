@@ -145,7 +145,7 @@ export default function NewsAndBlogs() {
   ];
 
   return (
-    <section className="bg-[#f7f4ed] py-20 sm:py-24 border-t border-[#e8e4d8]">
+    <section id="insights" className="bg-[#f7f4ed] py-20 sm:py-24 border-t border-[#e8e4d8] scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Eyebrow & Headline */}

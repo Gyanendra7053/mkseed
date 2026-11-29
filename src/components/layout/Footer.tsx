@@ -332,7 +332,7 @@ export default function Footer() {
             </div>
 
             {/* OTHER LINKS */}
-            <div>
+            <div id="careers" className="scroll-mt-20">
               <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-3">
                 OTHER LINKS
               </h3>

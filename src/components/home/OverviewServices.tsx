@@ -45,7 +45,7 @@ export default function OverviewServices() {
   ];
 
   return (
-    <div id="about" className="bg-[#f7f4ed] text-[#072533]">
+    <div id="about" className="bg-[#f7f4ed] text-[#072533] scroll-mt-20">
       {/* Top Part: About Us & Services Grid */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 pb-16">
         
@@ -84,7 +84,7 @@ export default function OverviewServices() {
         </div>
 
         {/* OUR SERVICES Grid */}
-        <div id="services" className="mt-14 sm:mt-16">
+        <div id="services" className="mt-14 sm:mt-16 scroll-mt-24">
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block mb-6">
             OUR SERVICES
           </span>
