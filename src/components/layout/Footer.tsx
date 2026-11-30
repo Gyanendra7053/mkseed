@@ -148,7 +148,9 @@ export default function Footer() {
           {/* Column 2: SOLUTIONS (col-span-3) */}
           <div className="lg:col-span-3">
             <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-5">
-              SOLUTIONS
+              <Link href="/services" className="hover:underline">
+                SERVICES &amp; SOLUTIONS
+              </Link>
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
@@ -261,7 +263,9 @@ export default function Footer() {
             {/* INDUSTRIES */}
             <div>
               <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-4">
-                INDUSTRIES
+                <Link href="/industries" className="hover:underline">
+                  INDUSTRIES
+                </Link>
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
@@ -305,26 +309,28 @@ export default function Footer() {
             {/* RESOURCES */}
             <div>
               <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-3">
-                RESOURCES
+                <Link href="/insights" className="hover:underline">
+                  RESOURCES &amp; INSIGHTS
+                </Link>
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="#blogs" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
                     Blogs
                   </Link>
                 </li>
                 <li>
-                  <Link href="#case-studies" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
                     Case studies
                   </Link>
                 </li>
                 <li>
-                  <Link href="#news" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
                     News
                   </Link>
                 </li>
                 <li>
-                  <Link href="#calculator" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/insights#calculator-section" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
                     NDA cost savings calculator
                   </Link>
                 </li>

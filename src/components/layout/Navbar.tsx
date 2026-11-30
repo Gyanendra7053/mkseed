@@ -8,9 +8,10 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navItems = [
-    { label: "Who we are", href: "/#who-we-are" },
-    { label: "Products", href: "/#products" },
-    { label: "Industries", href: "/#industries" },
+    { label: "About", href: "/#about" },
+    { label: "Services", href: "/services" },
+    { label: "Industries", href: "/industries" },
+    { label: "Insights", href: "/insights" },
     { label: "Careers", href: "/careers" },
   ];
 
