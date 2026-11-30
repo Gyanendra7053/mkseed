@@ -1,40 +1,169 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# M&K SEED GLOBAL (Mk Seed Solutions)
 
-## Getting Started
+A modern, high-performance web platform for **M&K Seed Global** (Mk Seed Solutions) — an Alternative Legal Services Provider (ALSP) delivering scalable solutions across **Contract Lifecycle Management (CLM)**, **Legal Operations & Analytics**, **Compliance & Risk Governance**, and **Applied Legal AI**.
 
-First, run the development server:
+Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
+
+---
+
+## 🌟 Overview & Key Features
+
+- **Branded Design System**: Styled in dark petrol navy (`#072533`), vibrant cyan (`#8ee0f5`), warm amber (`#f7941d` / `#ea580c`), and warm cream (`#f7f4ed`), inspired by modern architectural and corporate visual themes.
+- **Enterprise Legal Capabilities**: Comprehensive coverage of contract review, CLM platform adoption, multi-jurisdiction litigation support, regulatory compliance, and private equity deal automation.
+- **Interactive Tools**:
+  - **NDA Cost Savings Calculator** with real-time sliders for estimated annual agreements, cost reductions, and attorney hours saved.
+  - **Interactive Solution & Service Pillar Tabs** demonstrating capabilities, SLAs, and deliverables.
+  - **Interactive Career Philosophies & FAQs** with responsive accordion expanders.
+- **Full Static Prerendering**: Optimized static page generation for lightning-fast delivery and SEO readiness.
+
+---
+
+## 🧭 Page Routes & Navigation Structure
+
+| Route | Page | Description |
+|---|---|---|
+| `/` | **Home** | Full overview with architectural hero, 4 value pillars, service cards, measurable expectation metrics, technology ecosystem partners, and FAQs. |
+| `/services` | **Services** | Deep dive into 4 core pillars (CLM, Legal Ops, Compliance, Applied Legal AI) and the 4-step delivery methodology. |
+| `/industries` | **Industries** | Specialized solutions across 6 key sectors: Automotive, Private Equity, Technology & SaaS, Healthcare, Banking, and Energy. |
+| `/insights` | **Insights** | Thought leadership briefings, category-filtered articles, and the interactive NDA Cost Savings Calculator. |
+| `/careers` | **Careers** | Life at Mk Seed, core values & philosophy (Trust, Clarity, Integrity, Responsiveness, Empowerment), and talent inquiries. |
+| `/contact` | **Contact** | Inquiry form, consultation requests, global locations, and practice direct lines. |
+
+---
+
+## 🛠️ Technology Stack
+
+- **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
+- **Core Library**: [React 19](https://react.dev/)
+- **Language**: [TypeScript 5](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) with dedicated automated build compiler (`scripts/compile-css.js`)
+- **Icons**: Handcrafted accessible inline SVG iconography
+- **Bundler**: Webpack / Turbopack compatible
+
+---
+
+## 📁 Project Structure
+
+```text
+mkseed/
+├── public/                       # Static public assets
+│   ├── images/                   # Cropped visual images (hero, team, logo)
+│   │   ├── hero-building.jpg     # Architectural hero banner
+│   │   ├── hero-woman.jpg        # Professional visual banner
+│   │   └── careers-team.jpg      # Careers team photo
+│   └── Logo.jpg                  # M&K Seed Global brand logo
+├── scripts/
+│   └── compile-css.js            # Standalone Tailwind CSS v4 compiler script
+├── src/
+│   ├── app/                      # Next.js App Router routes & layouts
+│   │   ├── layout.tsx            # Global RootLayout (Navbar + Footer)
+│   │   ├── page.tsx              # Homepage
+│   │   ├── services/page.tsx     # Services Page
+│   │   ├── industries/page.tsx   # Industries Page
+│   │   ├── insights/page.tsx     # Insights Page
+│   │   ├── careers/page.tsx      # Careers Page
+│   │   ├── contact/page.tsx      # Contact Page
+│   │   ├── products/page.tsx     # Products redirect to /#products
+│   │   ├── globals.css           # Global Tailwind & design variables
+│   │   └── compiled-tailwind.css # Production-compiled Tailwind CSS
+│   └── components/
+│       ├── layout/               # Global navigation & footer
+│       │   ├── Navbar.tsx        # Sticky responsive header with cyan pill CTA
+│       │   └── Footer.tsx        # Comprehensive 4-column footer
+│       ├── home/                 # Homepage sections
+│       │   ├── Hero.tsx
+│       │   ├── OverviewServices.tsx
+│       │   ├── Expect.tsx
+│       │   ├── Solution.tsx
+│       │   ├── Differentiators.tsx
+│       │   ├── Help.tsx
+│       │   ├── Partners.tsx
+│       │   ├── Testimonials.tsx
+│       │   ├── NewsAndBlogs.tsx
+│       │   └── Faqs.tsx
+│       ├── services/             # Services page components
+│       │   ├── ServicesHero.tsx
+│       │   ├── ServicesPillars.tsx
+│       │   └── ServicesDeliveryModel.tsx
+│       ├── industries/           # Industries page components
+│       │   ├── IndustriesHero.tsx
+│       │   ├── IndustriesGrid.tsx
+│       │   └── IndustriesCaseStudies.tsx
+│       ├── insights/             # Insights page components
+│       │   ├── InsightsHero.tsx
+│       │   ├── InsightsFeed.tsx
+│       │   └── InsightsCalculatorCta.tsx
+│       ├── careers/              # Careers page components
+│       │   ├── CareersHero.tsx
+│       │   ├── CareersWhy.tsx
+│       │   ├── CareersValues.tsx
+│       │   ├── CareersFaq.tsx
+│       │   └── CareersCta.tsx
+│       └── contact/              # Contact page components
+│           ├── ContactSection.tsx
+│           ├── ContactTestimonials.tsx
+│           └── ContactCareersBanner.tsx
+├── package.json                  # Scripts and dependencies
+├── next.config.ts                # Next.js configuration
+├── tsconfig.json                 # TypeScript compiler options
+└── README.md                     # Project documentation
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- **Node.js**: v18.18.0 or higher
+- **npm**: v9.0.0 or higher
+
+### Installation
+
+Clone the repository and install the dependencies:
+
+```bash
+git clone <repository-url>
+cd mkseed
+npm install
+```
+
+### Running Locally
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Building for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Compile Tailwind CSS and create an optimized production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+To run the built production server locally:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🎨 Branding & Theme Guidelines
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Primary Brand Color**: `#072533` (Deep Petrol Navy)
+- **Primary Accent Color**: `#8ee0f5` (Electric Cyan)
+- **Secondary Accent Color**: `#ea580c` / `#f7941d` (Warm Amber & Orange)
+- **Neutral Light Background**: `#f7f4ed` (Warm Cream) and `#ffffff` (Clean White)
+- **Body Typography**: Dark Charcoal / Slate `#1e293b` on light surfaces; `#f1f5f9` on dark surfaces
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# Mkseed
-# Mkseed
-# Mkseed
-# mkseed
+---
+
+## 📄 License
+
+Proprietary — All rights reserved © M&K SEED GLOBAL (Mk Seed Solutions).

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "./compiled-tailwind.css";
-import AnnouncementBar from "@/components/layout/AnnouncementBar";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
@@ -18,7 +17,6 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased scroll-smooth">
       <body className="min-h-full flex flex-col font-sans text-[#072533] bg-[#f7f4ed] selection:bg-[#8ee0f5] selection:text-[#072533]">
-        <AnnouncementBar />
         <Navbar />
         <div className="flex-1">
           {children}
