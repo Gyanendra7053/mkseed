@@ -315,7 +315,7 @@ export default function Footer() {
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/blogs" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
                     Blogs
                   </Link>
                 </li>

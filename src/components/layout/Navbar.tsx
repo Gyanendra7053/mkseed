@@ -12,6 +12,7 @@ export default function Navbar() {
     { label: "Services", href: "/services" },
     { label: "Industries", href: "/industries" },
     { label: "Insights", href: "/insights" },
+    { label: "Blogs", href: "/blogs" },
     { label: "Careers", href: "/careers" },
   ];
 
@@ -40,7 +41,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center space-x-7 xl:space-x-8">
+          <nav className="hidden lg:flex items-center space-x-6 xl:space-x-7">
             {navItems.map((item) => (
               <Link
                 key={item.label}

@@ -104,7 +104,7 @@ export default function NewsAndBlogs() {
       title:
         "Lemon law claims for automotive manufacturers, from warranty complaint to litigation",
       date: "November 8, 2026",
-      href: "#lemon-law-claims",
+      href: "/blogs",
       thumbnail: (
         <div className="relative w-full aspect-[16/10] bg-gradient-to-r from-[#072533] via-[#093345] to-[#0c4056] rounded-2xl p-5 flex flex-col justify-between overflow-hidden shadow-inner border border-white/10">
           
