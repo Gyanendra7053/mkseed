@@ -21,23 +21,22 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
+          <Link
+            href="/"
+            aria-label="M&K Seed Global Home"
+            className="flex items-center shrink-0 group"
+          >
             {/* Brand Logo */}
-            <div className="relative w-9 h-9 rounded-lg overflow-hidden shadow-xs border border-white/20 shrink-0">
+            <div className="relative w-20 h-11 sm:w-24 sm:h-12 rounded-xl overflow-hidden bg-[#b4dff7] shadow-sm border border-white/20 shrink-0">
               <Image
                 src="/Logo.jpg"
                 alt="M&K SEED Logo"
                 fill
-                sizes="36px"
+                sizes="(max-width: 640px) 80px, 96px"
                 priority
-                className="object-cover group-hover:scale-105 transition-transform duration-200"
+                className="object-cover object-center scale-105 group-hover:scale-110 transition-transform duration-200"
               />
             </div>
-
-            {/* Typography */}
-            <span className="text-xl sm:text-[22px] font-black tracking-wider text-white">
-              M&amp;K SEED GLOBAL
-            </span>
           </Link>
 
           {/* Desktop Navigation Links */}
