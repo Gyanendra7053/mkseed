@@ -8,7 +8,7 @@ Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tail
 
 ## 🌟 Overview & Key Features
 
-- **Branded Design System**: Styled in dark petrol navy (`#072533`), vibrant cyan (`#8ee0f5`), warm amber (`#f7941d` / `#ea580c`), and warm cream (`#f7f4ed`), inspired by modern architectural and corporate visual themes.
+- **Branded Design System**: Styled in Deep Navy (`#032635`), Warm Ivory (`#f4efe2`), and Light Sky Blue (`#b4dff7`), reflecting trust, professionalism, and modern global excellence.
 - **Enterprise Legal Capabilities**: Comprehensive coverage of contract review, CLM platform adoption, multi-jurisdiction litigation support, regulatory compliance, and private equity deal automation.
 - **Interactive Tools**:
   - **NDA Cost Savings Calculator** with real-time sliders for estimated annual agreements, cost reductions, and attorney hours saved.
@@ -156,11 +156,10 @@ npm run start
 
 ## 🎨 Branding & Theme Guidelines
 
-- **Primary Brand Color**: `#072533` (Deep Petrol Navy)
-- **Primary Accent Color**: `#8ee0f5` (Electric Cyan)
-- **Secondary Accent Color**: `#ea580c` / `#f7941d` (Warm Amber & Orange)
-- **Neutral Light Background**: `#f7f4ed` (Warm Cream) and `#ffffff` (Clean White)
-- **Body Typography**: Dark Charcoal / Slate `#1e293b` on light surfaces; `#f1f5f9` on dark surfaces
+- **Primary Color 01 – Deep Navy**: `#032635` (RGB: 3, 38, 58) — trust, confidence, professionalism, and stability
+- **Primary Color 02 – Warm Ivory**: `#f4efe2` (RGB: 244, 239, 226) — elegance, clarity, and sophistication
+- **Secondary Color – Light Sky Blue**: `#b4dff7` (RGB: 180, 223, 247) — clarity, freshness, and modern highlights
+- **Surface Contrast**: `#ffffff` crisp white cards and `#021b26` deep navy footer/accents
 
 ---
 

@@ -42,14 +42,14 @@ export default function Hero() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#072533] via-[#082b3b] to-[#072533] text-white">
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#032635] via-[#042c3e] to-[#032635] text-white">
       {/* Ambient background glow */}
       <div
-        className="pointer-events-none absolute top-10 left-10 w-96 h-96 bg-cyan-400/10 rounded-full blur-3xl"
+        className="pointer-events-none absolute top-10 left-10 w-96 h-96 bg-[#b4dff7]/10 rounded-full blur-3xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute bottom-10 right-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl"
+        className="pointer-events-none absolute bottom-10 right-1/4 w-96 h-96 bg-[#b4dff7]/15 rounded-full blur-3xl"
         aria-hidden="true"
       />
 
@@ -60,7 +60,7 @@ export default function Hero() {
           {/* Left Column: Eyebrow, Main Heading, Subtitle & CTAs */}
           <div className="lg:col-span-7 flex flex-col justify-center z-10">
             {/* Eyebrow */}
-            <span className="text-xs sm:text-[13px] font-bold tracking-[0.2em] text-[#8ee0f5] uppercase mb-4 block">
+            <span className="text-xs sm:text-[13px] font-bold tracking-[0.2em] text-[#b4dff7] uppercase mb-4 block">
               PROFESSIONAL EXPERTISE. GLOBAL DELIVERY.
             </span>
 
@@ -70,7 +70,7 @@ export default function Hero() {
             </h1>
 
             {/* Subtitle */}
-            <p className="mt-5 text-base sm:text-[17px] leading-[1.65] text-[#b3cbd8] max-w-xl font-normal">
+            <p className="mt-5 text-base sm:text-[17px] leading-[1.65] text-[#cde4f0] max-w-xl font-normal">
               A global delivery partner providing specialised legal and business support services with a focus on quality, efficiency and scale.
             </p>
 
@@ -78,7 +78,7 @@ export default function Hero() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
                 href="#services"
-                className="inline-flex items-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-[#8ee0f5] hover:bg-[#a6eaf9] text-[#072533] font-bold text-sm sm:text-[15px] shadow-lg shadow-cyan-950/20 transition-all active:scale-[0.98]"
+                className="inline-flex items-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-[#b4dff7] hover:bg-[#cbe9fa] text-[#032635] font-bold text-sm sm:text-[15px] shadow-lg shadow-black/20 transition-all active:scale-[0.98]"
               >
                 <span>Explore Our Services</span>
                 <span className="text-base leading-none">→</span>
@@ -105,7 +105,7 @@ export default function Hero() {
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 560px"
               />
               <div
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#072533]/40 via-transparent to-transparent"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#032635]/40 via-transparent to-transparent"
                 aria-hidden="true"
               />
             </div>
@@ -115,7 +115,7 @@ export default function Hero() {
       </div>
 
       {/* Feature Strip / 4 Pillars Bar */}
-      <div className="border-t border-white/10 bg-[#051d28]/95 relative z-10">
+      <div className="border-t border-white/10 bg-[#021b26]/95 relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-6">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-0 lg:divide-x divide-white/10">
             {pillars.map((pillar) => (
@@ -130,7 +130,7 @@ export default function Hero() {
                   <div className="text-sm font-bold text-white tracking-wide">
                     {pillar.title}
                   </div>
-                  <div className="text-xs text-[#9bb5c4] mt-0.5">
+                  <div className="text-xs text-[#b8d2e0] mt-0.5">
                     {pillar.desc}
                   </div>
                 </div>

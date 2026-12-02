@@ -16,7 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="h-full antialiased scroll-smooth">
-      <body className="min-h-full flex flex-col font-sans text-[#072533] bg-[#f7f4ed] selection:bg-[#8ee0f5] selection:text-[#072533]">
+      <body className="min-h-full flex flex-col font-sans text-[#032635] bg-[#f4efe2] selection:bg-[#b4dff7] selection:text-[#032635]">
         <Navbar />
         <div className="flex-1">
           {children}

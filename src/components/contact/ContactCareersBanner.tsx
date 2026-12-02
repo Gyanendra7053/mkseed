@@ -6,12 +6,12 @@ export default function ContactCareersBanner() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Rounded Navy Card Container */}
-        <div className="relative overflow-hidden bg-[#052d48] rounded-[36px] sm:rounded-[44px] py-16 sm:py-20 px-6 sm:px-12 lg:px-16 text-center shadow-2xl border border-slate-100/10">
+        <div className="relative overflow-hidden bg-[#032635] rounded-[36px] sm:rounded-[44px] py-16 sm:py-20 px-6 sm:px-12 lg:px-16 text-center shadow-2xl border border-slate-100/10">
           
-          {/* Decorative Orange Organic Blobs in bottom-right matching screenshot */}
+          {/* Decorative Light Sky Blue Organic Blobs in bottom-right */}
           <div className="pointer-events-none absolute bottom-0 right-0 select-none overflow-hidden z-0">
             <svg
-              className="w-72 h-44 sm:w-96 sm:h-56 text-[#f7941d] translate-x-8 translate-y-6 opacity-95"
+              className="w-72 h-44 sm:w-96 sm:h-56 text-[#b4dff7] translate-x-8 translate-y-6 opacity-90"
               viewBox="0 0 320 200"
               fill="currentColor"
             >
@@ -50,7 +50,7 @@ export default function ContactCareersBanner() {
             {/* Main Headline */}
             <h2 className="text-2xl sm:text-3xl lg:text-[38px] font-black text-white tracking-tight leading-snug">
               Looking for a{" "}
-              <span className="text-[#f7941d] underline decoration-[#f7941d] decoration-2 underline-offset-4 font-black">
+              <span className="text-[#b4dff7] underline decoration-[#b4dff7] decoration-2 underline-offset-4 font-black">
                 career with Mk seed
               </span>
               ?
@@ -65,11 +65,11 @@ export default function ContactCareersBanner() {
             <div className="mt-8">
               <Link
                 href="/careers"
-                className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-2xl bg-[#ea580c] hover:bg-[#d94e07] text-white font-bold text-sm sm:text-[15px] shadow-lg shadow-orange-950/20 transition-all hover:scale-[1.02] active:scale-[0.98] group"
+                className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-2xl bg-[#b4dff7] hover:bg-[#cbe9fa] text-[#032635] font-bold text-sm sm:text-[15px] shadow-lg transition-all hover:scale-[1.02] active:scale-[0.98] group"
               >
                 <span>Check out open positions</span>
-                {/* White circle with orange arrow */}
-                <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center text-[#ea580c] shadow-xs group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200">
+                {/* White circle with Deep Navy arrow */}
+                <div className="w-8 h-8 rounded-full bg-[#032635] flex items-center justify-center text-[#b4dff7] shadow-xs group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200">
                   <svg
                     className="w-4 h-4"
                     fill="none"

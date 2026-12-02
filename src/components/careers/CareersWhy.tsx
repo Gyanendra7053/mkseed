@@ -8,7 +8,7 @@ export default function CareersWhy() {
         "As Mk Seed Solutions grows, new opportunities grow with it. Take on greater responsibilities, build new skills, and explore different career paths across teams and functions.",
       icon: (
         <svg
-          className="w-8 h-8 text-[#072533]"
+          className="w-8 h-8 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -31,7 +31,7 @@ export default function CareersWhy() {
         "Work with colleagues, clients, and partners across industries, markets, and time zones while building experience on projects with an international perspective.",
       icon: (
         <svg
-          className="w-8 h-8 text-[#072533]"
+          className="w-8 h-8 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -52,7 +52,7 @@ export default function CareersWhy() {
         "Innovation is part of our everyday work. From legal AI to contract lifecycle management and legal operations, you'll contribute to solutions that are shaping the future of legal services.",
       icon: (
         <svg
-          className="w-8 h-8 text-[#072533]"
+          className="w-8 h-8 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -75,7 +75,7 @@ export default function CareersWhy() {
         "Strong relationships are built on trust, integrity, and respect. Those principles define how we work with our clients and with one another.",
       icon: (
         <svg
-          className="w-8 h-8 text-[#072533]"
+          className="w-8 h-8 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -103,13 +103,13 @@ export default function CareersWhy() {
         {/* Eyebrow & Headline */}
         <div className="max-w-4xl mb-12 sm:mb-16">
           <div className="flex items-center gap-2 mb-3">
-            <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#ea580c]">
+            <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#08435c]">
               Why Mk Seed Solutions
             </span>
           </div>
-          <div className="w-12 h-1 bg-[#ea580c] rounded-full mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#072533] leading-[1.2]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#032635] leading-[1.2]">
             Build your career with a company that&apos;s growing, innovating, and investing in its people
           </h2>
 
@@ -118,23 +118,23 @@ export default function CareersWhy() {
           </p>
         </div>
 
-        {/* 4 Cards Grid - Styled with warm amber matching the screenshot */}
+        {/* 4 Cards Grid - Styled with Light Sky Blue (#b4dff7) */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           {cards.map((card, idx) => (
             <div
               key={idx}
-              className="group relative bg-[#f9a03f] hover:bg-[#faaa53] text-[#072533] rounded-[22px] p-7 sm:p-9 shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between min-h-[220px]"
+              className="group relative bg-[#b4dff7] hover:bg-[#cbe9fa] text-[#032635] rounded-[22px] p-7 sm:p-9 shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between min-h-[220px] border border-[#9cd2f2]"
             >
               <div className="flex items-start justify-between gap-4 mb-4">
-                <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-[#072533] leading-snug">
+                <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-[#032635] leading-snug">
                   {card.title}
                 </h3>
-                <div className="w-12 h-12 rounded-xl bg-black/10 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform duration-200">
+                <div className="w-12 h-12 rounded-xl bg-[#032635]/10 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform duration-200">
                   {card.icon}
                 </div>
               </div>
 
-              <p className="text-sm sm:text-[15px] font-medium leading-relaxed text-[#072533]/90">
+              <p className="text-sm sm:text-[15px] font-medium leading-relaxed text-[#032635]/90">
                 {card.description}
               </p>
             </div>

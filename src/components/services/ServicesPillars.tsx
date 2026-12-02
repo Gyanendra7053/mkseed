@@ -132,17 +132,17 @@ export default function ServicesPillars() {
   const currentPillar = pillars.find((p) => p.id === activeTab) || pillars[0];
 
   return (
-    <section id="service-pillars" className="bg-[#f7f4ed] py-20 sm:py-28 border-b border-[#e8e4d8] scroll-mt-20">
+    <section id="service-pillars" className="bg-[#f4efe2] py-20 sm:py-28 border-b border-[#e4dcc9] scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="max-w-4xl mb-12 sm:mb-16">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block mb-2">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#032635]/60 block mb-2">
             Our Core Pillars
           </span>
-          <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-[#072533] tracking-tight leading-[1.18]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-[#032635] tracking-tight leading-[1.18]">
             Comprehensive services tailored for corporate legal departments and law firms
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -161,14 +161,14 @@ export default function ServicesPillars() {
                 onClick={() => setActiveTab(pillar.id)}
                 className={`text-left p-5 rounded-2xl transition-all duration-200 cursor-pointer border flex flex-col justify-between ${
                   isActive
-                    ? "bg-[#072533] text-white border-[#072533] shadow-lg ring-2 ring-[#8ee0f5]/50 scale-[1.01]"
-                    : "bg-white text-[#072533] border-[#e8e4d8] hover:border-[#8ee0f5] hover:bg-white/90 shadow-xs"
+                    ? "bg-[#032635] text-white border-[#032635] shadow-lg ring-2 ring-[#b4dff7]/50 scale-[1.01]"
+                    : "bg-white text-[#032635] border-[#e4dcc9] hover:border-[#b4dff7] hover:bg-white/90 shadow-xs"
                 }`}
               >
                 <div>
                   <span
                     className={`inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md mb-2 ${
-                      isActive ? "bg-white/10 text-[#8ee0f5]" : "bg-[#f7f4ed] text-[#072533]/70"
+                      isActive ? "bg-white/10 text-[#b4dff7]" : "bg-[#f4efe2] text-[#032635]/70"
                     }`}
                   >
                     {pillar.badge}
@@ -179,10 +179,10 @@ export default function ServicesPillars() {
                 </div>
 
                 <div className="mt-4 flex items-center justify-between text-xs font-bold">
-                  <span className={isActive ? "text-[#8ee0f5]" : "text-slate-500"}>
+                  <span className={isActive ? "text-[#b4dff7]" : "text-slate-500"}>
                     {isActive ? "Active View" : "Explore →"}
                   </span>
-                  {isActive && <div className="w-2 h-2 rounded-full bg-[#8ee0f5]" />}
+                  {isActive && <div className="w-2 h-2 rounded-full bg-[#b4dff7]" />}
                 </div>
               </button>
             );
@@ -190,18 +190,18 @@ export default function ServicesPillars() {
         </div>
 
         {/* Detailed Pillar Container */}
-        <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#e8e4d8] shadow-xl">
+        <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#e4dcc9] shadow-xl">
           
           {/* Top Info Banner */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pb-8 border-b border-slate-100">
             <div className="lg:col-span-8">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#ea580c] block mb-1">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#08435c] block mb-1">
                 {currentPillar.badge}
               </span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#072533] tracking-tight">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#032635] tracking-tight">
                 {currentPillar.title}
               </h3>
-              <p className="text-base sm:text-[17px] font-semibold text-[#0c445c] mt-1.5">
+              <p className="text-base sm:text-[17px] font-semibold text-[#08435c] mt-1.5">
                 {currentPillar.tagline}
               </p>
               <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
@@ -210,13 +210,13 @@ export default function ServicesPillars() {
             </div>
 
             {/* Metrics column */}
-            <div className="lg:col-span-4 bg-[#f7f4ed] rounded-2xl p-6 border border-[#e8e4d8] space-y-4">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#072533]/70 block">
+            <div className="lg:col-span-4 bg-[#f4efe2] rounded-2xl p-6 border border-[#e4dcc9] space-y-4">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#032635]/70 block">
                 Measurable Impact
               </span>
               {currentPillar.metrics.map((m, idx) => (
-                <div key={idx} className="border-t border-[#e8e4d8]/80 pt-3 first:border-none first:pt-0">
-                  <p className="text-lg font-black text-[#072533]">{m.label}</p>
+                <div key={idx} className="border-t border-[#e4dcc9]/80 pt-3 first:border-none first:pt-0">
+                  <p className="text-lg font-black text-[#032635]">{m.label}</p>
                   <p className="text-xs text-slate-600 mt-0.5">{m.detail}</p>
                 </div>
               ))}
@@ -225,7 +225,7 @@ export default function ServicesPillars() {
 
           {/* Capabilities Grid */}
           <div className="mt-8">
-            <h4 className="text-sm font-bold uppercase tracking-wider text-[#072533]/60 mb-6">
+            <h4 className="text-sm font-bold uppercase tracking-wider text-[#032635]/60 mb-6">
               Specific Capabilities &amp; Deliverables
             </h4>
 
@@ -233,14 +233,14 @@ export default function ServicesPillars() {
               {currentPillar.capabilities.map((cap, i) => (
                 <div
                   key={i}
-                  className="bg-[#faf9f5] rounded-2xl p-6 border border-[#e8e4d8] hover:border-[#8ee0f5] transition-colors"
+                  className="bg-[#faf7ef] rounded-2xl p-6 border border-[#e4dcc9] hover:border-[#b4dff7] transition-colors"
                 >
                   <div className="flex items-start gap-3.5">
-                    <div className="w-8 h-8 rounded-lg bg-[#072533] text-[#8ee0f5] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
+                    <div className="w-8 h-8 rounded-lg bg-[#032635] text-[#b4dff7] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                       0{i + 1}
                     </div>
                     <div>
-                      <h5 className="font-bold text-base text-[#072533]">
+                      <h5 className="font-bold text-base text-[#032635]">
                         {cap.name}
                       </h5>
                       <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
@@ -257,12 +257,12 @@ export default function ServicesPillars() {
           <div className="mt-10 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
             <div>
               <p className="text-xs text-slate-500 font-medium">Ready to discuss your requirements?</p>
-              <p className="text-sm font-bold text-[#072533]">Talk directly with our practice directors</p>
+              <p className="text-sm font-bold text-[#032635]">Talk directly with our practice directors</p>
             </div>
             
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#072533] hover:bg-[#0c445c] text-white font-bold text-xs sm:text-sm transition-all shadow-sm"
+              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#032635] hover:bg-[#08435c] text-white font-bold text-xs sm:text-sm transition-all shadow-sm"
             >
               <span>Consult on {currentPillar.title}</span>
               <span>→</span>

@@ -256,18 +256,18 @@ export default function BlogsGrid() {
   return (
     <section
       id="blogs-feed"
-      className="bg-[#f7f4ed] py-20 sm:py-28 border-b border-[#e8e4d8] scroll-mt-20"
+      className="bg-[#f4efe2] py-20 sm:py-28 border-b border-[#e4dcc9] scroll-mt-20"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header & Search */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block mb-2">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#032635]/60 block mb-2">
               Articles &amp; Practitioner Guides
             </span>
-            <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mb-4" />
-            <h2 className="text-3xl sm:text-4xl font-black text-[#072533] tracking-tight">
+            <div className="w-12 h-1 bg-[#b4dff7] rounded-full mb-4" />
+            <h2 className="text-3xl sm:text-4xl font-black text-[#032635] tracking-tight">
               Latest from the M&amp;K Seed Blog
             </h2>
           </div>
@@ -284,7 +284,7 @@ export default function BlogsGrid() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search CLM, AI, FINRA, Lemon Law..."
-                className="w-full pl-10 pr-4 py-2.5 rounded-full bg-white border border-[#e8e4d8] text-sm text-[#072533] placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#8ee0f5] shadow-xs"
+                className="w-full pl-10 pr-4 py-2.5 rounded-full bg-white border border-[#e4dcc9] text-sm text-[#032635] placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#b4dff7] shadow-xs"
               />
               <svg
                 className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"
@@ -304,7 +304,7 @@ export default function BlogsGrid() {
         </div>
 
         {/* Category Filter Tabs */}
-        <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-12 pb-4 border-b border-[#e8e4d8]">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-12 pb-4 border-b border-[#e4dcc9]">
           {categories.map((cat) => {
             const count =
               cat === "All"
@@ -319,16 +319,16 @@ export default function BlogsGrid() {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all flex items-center gap-2 cursor-pointer ${
                   isActive
-                    ? "bg-[#072533] text-white shadow-sm"
-                    : "bg-white text-[#072533] hover:bg-white/80 border border-[#e8e4d8]"
+                    ? "bg-[#032635] text-white shadow-sm"
+                    : "bg-white text-[#032635] hover:bg-white/80 border border-[#e4dcc9]"
                 }`}
               >
                 <span>{cat}</span>
                 <span
                   className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${
                     isActive
-                      ? "bg-white/20 text-[#8ee0f5]"
-                      : "bg-[#f7f4ed] text-slate-600"
+                      ? "bg-white/20 text-[#b4dff7]"
+                      : "bg-[#f4efe2] text-slate-600"
                   }`}
                 >
                   {count}
@@ -340,8 +340,8 @@ export default function BlogsGrid() {
 
         {/* Blog Cards Grid */}
         {filteredPosts.length === 0 ? (
-          <div className="bg-white rounded-3xl p-12 text-center border border-[#e8e4d8]">
-            <p className="text-lg font-bold text-[#072533]">
+          <div className="bg-white rounded-3xl p-12 text-center border border-[#e4dcc9]">
+            <p className="text-lg font-bold text-[#032635]">
               No matching articles found
             </p>
             <p className="text-sm text-slate-500 mt-1">
@@ -353,7 +353,7 @@ export default function BlogsGrid() {
                 setSelectedCategory("All");
                 setSearchQuery("");
               }}
-              className="mt-4 px-5 py-2 rounded-full bg-[#072533] text-white text-xs font-bold cursor-pointer"
+              className="mt-4 px-5 py-2 rounded-full bg-[#032635] text-white text-xs font-bold cursor-pointer"
             >
               Reset Filters
             </button>
@@ -363,11 +363,11 @@ export default function BlogsGrid() {
             {filteredPosts.map((post) => (
               <article
                 key={post.id}
-                className="bg-white rounded-3xl p-7 border border-[#e8e4d8] hover:border-[#8ee0f5] shadow-xs hover:shadow-xl transition-all duration-200 flex flex-col justify-between group"
+                className="bg-white rounded-3xl p-7 border border-[#e4dcc9] hover:border-[#b4dff7] shadow-xs hover:shadow-xl transition-all duration-200 flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#f7f4ed] text-[#072533] border border-[#e8e4d8]">
+                    <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#f4efe2] text-[#032635] border border-[#e4dcc9]">
                       {post.category}
                     </span>
                     <span className="text-xs text-slate-400 font-medium">
@@ -375,7 +375,7 @@ export default function BlogsGrid() {
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-bold text-[#072533] group-hover:text-[#0c445c] transition-colors leading-snug">
+                  <h3 className="text-xl font-bold text-[#032635] group-hover:text-[#08435c] transition-colors leading-snug">
                     {post.title}
                   </h3>
 
@@ -389,7 +389,7 @@ export default function BlogsGrid() {
                     <p className="text-[11px] text-slate-400 font-medium">
                       {post.date}
                     </p>
-                    <p className="text-xs font-semibold text-[#072533]">
+                    <p className="text-xs font-semibold text-[#032635]">
                       {post.author}
                     </p>
                   </div>
@@ -397,7 +397,7 @@ export default function BlogsGrid() {
                   <button
                     type="button"
                     onClick={() => setActivePost(post)}
-                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#072533] group-hover:text-[#ea580c] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#032635] group-hover:text-[#08435c] transition-colors cursor-pointer"
                   >
                     <span>Read Article</span>
                     <span className="transition-transform group-hover:translate-x-1">
@@ -415,7 +415,7 @@ export default function BlogsGrid() {
       {/* Article Reader Modal */}
       {activePost && (
         <div
-          className="fixed inset-0 z-50 bg-[#072533]/80 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+          className="fixed inset-0 z-50 bg-[#032635]/80 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
           onClick={() => setActivePost(null)}
         >
           <div
@@ -431,16 +431,16 @@ export default function BlogsGrid() {
               ✕
             </button>
 
-            <span className="inline-block px-3 py-1 rounded-md text-xs font-bold bg-[#f7f4ed] text-[#072533] border border-[#e8e4d8] mb-3">
+            <span className="inline-block px-3 py-1 rounded-md text-xs font-bold bg-[#f4efe2] text-[#032635] border border-[#e4dcc9] mb-3">
               {activePost.category}
             </span>
 
-            <h3 className="text-2xl sm:text-3xl font-black text-[#072533] leading-snug pr-8">
+            <h3 className="text-2xl sm:text-3xl font-black text-[#032635] leading-snug pr-8">
               {activePost.title}
             </h3>
 
             <div className="flex flex-wrap items-center gap-3 mt-3 text-xs text-slate-500 pb-5 border-b border-slate-100">
-              <span className="font-semibold text-[#072533]">
+              <span className="font-semibold text-[#032635]">
                 {activePost.author}
               </span>
               <span>•</span>
@@ -450,8 +450,8 @@ export default function BlogsGrid() {
             </div>
 
             {/* Key Takeaways Box */}
-            <div className="mt-6 bg-[#f7f4ed] rounded-2xl p-5 border border-[#e8e4d8]">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#072533] mb-2.5">
+            <div className="mt-6 bg-[#f4efe2] rounded-2xl p-5 border border-[#e4dcc9]">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-[#032635] mb-2.5">
                 Key Takeaways
               </h4>
               <ul className="space-y-1.5 text-sm text-slate-700 list-disc pl-5">
@@ -465,7 +465,7 @@ export default function BlogsGrid() {
             <div className="mt-6 space-y-5">
               {activePost.sections.map((sec, idx) => (
                 <div key={idx}>
-                  <h4 className="text-base sm:text-lg font-bold text-[#072533] mb-1.5">
+                  <h4 className="text-base sm:text-lg font-bold text-[#032635] mb-1.5">
                     {sec.heading}
                   </h4>
                   <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
@@ -482,7 +482,7 @@ export default function BlogsGrid() {
               </p>
               <Link
                 href="/contact"
-                className="px-6 py-2.5 rounded-full bg-[#072533] hover:bg-[#0c445c] text-white font-bold text-xs sm:text-sm transition-colors shadow-sm"
+                className="px-6 py-2.5 rounded-full bg-[#032635] hover:bg-[#08435c] text-white font-bold text-xs sm:text-sm transition-colors shadow-sm"
               >
                 Speak with Our Practice Team →
               </Link>

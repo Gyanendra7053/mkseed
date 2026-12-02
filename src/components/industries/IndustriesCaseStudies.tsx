@@ -29,16 +29,16 @@ export default function IndustriesCaseStudies() {
   ];
 
   return (
-    <section className="bg-white py-20 sm:py-28 border-b border-[#e8e4d8]">
+    <section className="bg-white py-20 sm:py-28 border-b border-[#e4dcc9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="max-w-3xl mb-14">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block mb-2">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#032635]/60 block mb-2">
             Proven Sector Results
           </span>
-          <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mb-4" />
-          <h2 className="text-3xl sm:text-4xl font-black text-[#072533] tracking-tight">
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mb-4" />
+          <h2 className="text-3xl sm:text-4xl font-black text-[#032635] tracking-tight">
             How we solve industry-defining legal bottlenecks
           </h2>
           <p className="mt-4 text-base text-slate-600 leading-relaxed font-normal">
@@ -51,28 +51,28 @@ export default function IndustriesCaseStudies() {
           {cases.map((c, i) => (
             <div
               key={i}
-              className="bg-[#f7f4ed] rounded-3xl p-8 border border-[#e8e4d8] hover:border-[#8ee0f5] shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
+              className="bg-[#f4efe2] rounded-3xl p-8 border border-[#e4dcc9] hover:border-[#b4dff7] shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
             >
               <div>
-                <span className="px-3 py-1 rounded-full text-[11px] font-bold bg-[#072533] text-[#8ee0f5] inline-block mb-4">
+                <span className="px-3 py-1 rounded-full text-[11px] font-bold bg-[#032635] text-[#b4dff7] inline-block mb-4">
                   {c.industry}
                 </span>
-                <h3 className="text-xl font-bold text-[#072533] leading-snug mb-2">
+                <h3 className="text-xl font-bold text-[#032635] leading-snug mb-2">
                   {c.title}
                 </h3>
-                <div className="py-2.5 px-3.5 rounded-xl bg-white border border-[#e8e4d8] mb-4">
-                  <p className="text-xs font-extrabold text-[#0c445c]">{c.metrics}</p>
+                <div className="py-2.5 px-3.5 rounded-xl bg-white border border-[#e4dcc9] mb-4">
+                  <p className="text-xs font-extrabold text-[#08435c]">{c.metrics}</p>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
                   {c.overview}
                 </p>
               </div>
 
-              <div className="pt-6 mt-6 border-t border-[#e8e4d8]/80 flex items-center justify-between">
+              <div className="pt-6 mt-6 border-t border-[#e4dcc9]/80 flex items-center justify-between">
                 <span className="text-xs font-bold text-slate-500">{c.tag}</span>
                 <Link
                   href="/contact"
-                  className="text-xs font-bold text-[#072533] hover:text-[#ea580c] transition-colors"
+                  className="text-xs font-bold text-[#032635] hover:text-[#08435c] transition-colors"
                 >
                   Request Case Study →
                 </Link>
@@ -82,9 +82,9 @@ export default function IndustriesCaseStudies() {
         </div>
 
         {/* Closing Banner */}
-        <div className="mt-16 bg-[#072533] rounded-3xl p-8 sm:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 shadow-xl">
+        <div className="mt-16 bg-[#032635] rounded-3xl p-8 sm:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 shadow-xl">
           <div className="max-w-2xl">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#8ee0f5] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#b4dff7] block mb-2">
               Industry Playbooks
             </span>
             <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
@@ -98,7 +98,7 @@ export default function IndustriesCaseStudies() {
           <div className="shrink-0">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#8ee0f5] hover:bg-[#a6eaf9] text-[#072533] font-bold text-sm sm:text-base shadow-md transition-all active:scale-[0.98]"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#b4dff7] hover:bg-[#cbe9fa] text-[#032635] font-bold text-sm sm:text-base shadow-md transition-all active:scale-[0.98]"
             >
               <span>Schedule Sector Briefing</span>
               <span>→</span>

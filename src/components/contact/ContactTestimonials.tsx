@@ -33,18 +33,18 @@ export default function ContactTestimonials() {
   ];
 
   return (
-    <section className="bg-white py-16 sm:py-20 lg:py-24 border-t border-slate-100 relative overflow-hidden">
+    <section className="bg-[#f4efe2] py-16 sm:py-20 lg:py-24 border-t border-[#e4dcc9] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
         
         {/* Section Eyebrow & Headline */}
         <div className="max-w-5xl">
-          <span className="text-sm sm:text-[15px] font-bold text-gray-700 tracking-wide block">
+          <span className="text-sm sm:text-[15px] font-bold text-[#032635]/70 tracking-wide block">
             Client testimonials
           </span>
-          {/* Orange underline bar */}
-          <div className="w-12 h-1 bg-[#f7941d] rounded-full mt-2 mb-4" />
+          {/* Light Sky Blue underline bar */}
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mt-2 mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#0f172a] leading-[1.2]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#032635] leading-[1.2]">
             See how teams use Mk seed to improve speed, consistency, and delivery quality
           </h2>
         </div>
@@ -54,8 +54,8 @@ export default function ContactTestimonials() {
       {/* Infinite Horizontal Carousel Slider Container */}
       <div className="relative w-full overflow-hidden py-4">
         {/* Left and right soft edge fade gradients */}
-        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-8 sm:w-16 bg-gradient-to-r from-white to-transparent z-10" />
-        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-8 sm:w-16 bg-gradient-to-l from-white to-transparent z-10" />
+        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-8 sm:w-16 bg-gradient-to-r from-[#f4efe2] to-transparent z-10" />
+        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-8 sm:w-16 bg-gradient-to-l from-[#f4efe2] to-transparent z-10" />
 
         {/* Marquee Animation Styles */}
         <style>{`
@@ -86,16 +86,16 @@ export default function ContactTestimonials() {
             {testimonials.map((item) => (
               <div
                 key={item.id}
-                className="w-[300px] sm:w-[350px] md:w-[380px] shrink-0 bg-gradient-to-b from-[#bfe0ff] via-[#92c5fd] to-[#60a5fa] rounded-3xl p-6 sm:p-7 border border-sky-300/60 border-b-[8px] border-b-[#072533] shadow-lg flex flex-col justify-between hover:-translate-y-1 transition-all duration-200 select-none"
+                className="w-[300px] sm:w-[350px] md:w-[380px] shrink-0 bg-gradient-to-b from-[#d4ecfa] via-[#b4dff7] to-[#8ccbf0] rounded-3xl p-6 sm:p-7 border border-sky-300/60 border-b-[8px] border-b-[#032635] shadow-lg flex flex-col justify-between hover:-translate-y-1 transition-all duration-200 select-none"
               >
                 <div>
                   {/* Quotation Mark */}
-                  <div className="text-[#072533] text-3xl font-serif font-black leading-none mb-2 select-none">
+                  <div className="text-[#032635] text-3xl font-serif font-black leading-none mb-2 select-none">
                     “
                   </div>
 
                   {/* 5 Stars Rating */}
-                  <div className="flex items-center gap-0.5 text-[#f59e0b] text-sm mb-4">
+                  <div className="flex items-center gap-0.5 text-[#032635] text-sm mb-4">
                     <span>★</span>
                     <span>★</span>
                     <span>★</span>
@@ -104,13 +104,13 @@ export default function ContactTestimonials() {
                   </div>
 
                   {/* Quote Text */}
-                  <p className="text-[#072533] text-[13px] sm:text-[13.5px] font-medium leading-relaxed">
+                  <p className="text-[#032635] text-[13px] sm:text-[13.5px] font-medium leading-relaxed">
                     {item.quote}
                   </p>
                 </div>
 
                 {/* Author / Role */}
-                <div className="mt-6 pt-4 border-t border-[#072533]/15 text-[11px] sm:text-xs text-[#072533]/85 font-semibold leading-snug">
+                <div className="mt-6 pt-4 border-t border-[#032635]/15 text-[11px] sm:text-xs text-[#032635]/85 font-semibold leading-snug">
                   {item.author}
                 </div>
               </div>
@@ -122,16 +122,16 @@ export default function ContactTestimonials() {
             {testimonials.map((item) => (
               <div
                 key={`dup-${item.id}`}
-                className="w-[300px] sm:w-[350px] md:w-[380px] shrink-0 bg-gradient-to-b from-[#bfe0ff] via-[#92c5fd] to-[#60a5fa] rounded-3xl p-6 sm:p-7 border border-sky-300/60 border-b-[8px] border-b-[#072533] shadow-lg flex flex-col justify-between hover:-translate-y-1 transition-all duration-200 select-none"
+                className="w-[300px] sm:w-[350px] md:w-[380px] shrink-0 bg-gradient-to-b from-[#d4ecfa] via-[#b4dff7] to-[#8ccbf0] rounded-3xl p-6 sm:p-7 border border-sky-300/60 border-b-[8px] border-b-[#032635] shadow-lg flex flex-col justify-between hover:-translate-y-1 transition-all duration-200 select-none"
               >
                 <div>
                   {/* Quotation Mark */}
-                  <div className="text-[#072533] text-3xl font-serif font-black leading-none mb-2 select-none">
+                  <div className="text-[#032635] text-3xl font-serif font-black leading-none mb-2 select-none">
                     “
                   </div>
 
                   {/* 5 Stars Rating */}
-                  <div className="flex items-center gap-0.5 text-[#f59e0b] text-sm mb-4">
+                  <div className="flex items-center gap-0.5 text-[#032635] text-sm mb-4">
                     <span>★</span>
                     <span>★</span>
                     <span>★</span>
@@ -140,13 +140,13 @@ export default function ContactTestimonials() {
                   </div>
 
                   {/* Quote Text */}
-                  <p className="text-[#072533] text-[13px] sm:text-[13.5px] font-medium leading-relaxed">
+                  <p className="text-[#032635] text-[13px] sm:text-[13.5px] font-medium leading-relaxed">
                     {item.quote}
                   </p>
                 </div>
 
                 {/* Author / Role */}
-                <div className="mt-6 pt-4 border-t border-[#072533]/15 text-[11px] sm:text-xs text-[#072533]/85 font-semibold leading-snug">
+                <div className="mt-6 pt-4 border-t border-[#032635]/15 text-[11px] sm:text-xs text-[#032635]/85 font-semibold leading-snug">
                   {item.author}
                 </div>
               </div>

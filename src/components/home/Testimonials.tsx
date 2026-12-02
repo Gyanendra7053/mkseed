@@ -18,15 +18,15 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="bg-gradient-to-b from-[#072533] via-[#093345] to-[#072533] text-white py-20 sm:py-28 relative overflow-hidden">
+    <section className="bg-gradient-to-b from-[#032635] via-[#053347] to-[#032635] text-white py-20 sm:py-28 relative overflow-hidden">
       
       {/* Ambient background glows */}
       <div
-        className="pointer-events-none absolute top-1/4 -left-20 w-80 h-80 bg-[#8ee0f5]/10 rounded-full blur-3xl"
+        className="pointer-events-none absolute top-1/4 -left-20 w-80 h-80 bg-[#b4dff7]/10 rounded-full blur-3xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute bottom-1/4 -right-20 w-80 h-80 bg-teal-400/10 rounded-full blur-3xl"
+        className="pointer-events-none absolute bottom-1/4 -right-20 w-80 h-80 bg-[#b4dff7]/10 rounded-full blur-3xl"
         aria-hidden="true"
       />
 
@@ -34,11 +34,11 @@ export default function Testimonials() {
         
         {/* Section Eyebrow & Headline */}
         <div className="max-w-4xl mb-14">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#8ee0f5] block">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#b4dff7] block">
             Client testimonials
           </span>
           {/* Cyan underline bar */}
-          <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mt-2 mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mt-2 mb-4" />
 
           <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-white leading-[1.2]">
             See how legal teams use M&amp;K Seed Global to improve speed, consistency, and delivery quality
@@ -50,11 +50,11 @@ export default function Testimonials() {
           {testimonials.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#051d28]/95 backdrop-blur-sm rounded-3xl p-8 sm:p-9 border border-white/10 shadow-2xl flex flex-col justify-between hover:border-[#8ee0f5]/40 transition-all duration-200 group"
+              className="bg-[#021b26]/95 backdrop-blur-sm rounded-3xl p-8 sm:p-9 border border-white/10 shadow-2xl flex flex-col justify-between hover:border-[#b4dff7]/40 transition-all duration-200 group"
             >
               <div>
                 {/* 5 Stars Rating in Cyan */}
-                <div className="flex items-center gap-1 text-[#8ee0f5] text-lg mb-6">
+                <div className="flex items-center gap-1 text-[#b4dff7] text-lg mb-6">
                   {[...Array(5)].map((_, i) => (
                     <svg
                       key={i}
@@ -79,7 +79,7 @@ export default function Testimonials() {
                 </span>
 
                 {/* Styled Quote Mark Icon */}
-                <div className="text-white/10 group-hover:text-[#8ee0f5]/30 transition-colors shrink-0">
+                <div className="text-white/10 group-hover:text-[#b4dff7]/30 transition-colors shrink-0">
                   <svg className="w-9 h-9 fill-current" viewBox="0 0 24 24">
                     <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
                   </svg>

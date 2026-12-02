@@ -101,8 +101,8 @@ export default function Partners() {
         <div className="flex items-center gap-2">
           {/* LinkSquares cyan linked squares icon */}
           <div className="relative w-5 h-5">
-            <div className="absolute top-0 left-0 w-3.5 h-3.5 border-2 border-[#8ee0f5] rounded-xs" />
-            <div className="absolute bottom-0 right-0 w-3.5 h-3.5 border-2 border-[#8ee0f5] rounded-xs bg-white" />
+            <div className="absolute top-0 left-0 w-3.5 h-3.5 border-2 border-[#b4dff7] rounded-xs" />
+            <div className="absolute bottom-0 right-0 w-3.5 h-3.5 border-2 border-[#b4dff7] rounded-xs bg-white" />
           </div>
           <span className="font-extrabold text-[17px] tracking-tight text-[#112437]">
             LinkSquares
@@ -134,8 +134,8 @@ export default function Partners() {
       name: "LEAH",
       svg: (
         <div className="flex items-center">
-          <span className="font-black text-[20px] tracking-widest text-[#0f172a]">
-            LEAH<span className="text-[#8ee0f5]">.</span>
+          <span className="font-black text-[20px] tracking-widest text-[#032635]">
+            LEAH<span className="text-[#b4dff7]">.</span>
           </span>
         </div>
       ),
@@ -143,31 +143,31 @@ export default function Partners() {
   ];
 
   return (
-    <section className="bg-[#f7f4ed] py-20 sm:py-24 border-t border-[#e8e4d8]">
+    <section className="bg-[#f4efe2] py-20 sm:py-24 border-t border-[#e4dcc9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Eyebrow & Headline */}
         <div className="max-w-4xl mb-12">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#032635]/60 block">
             Our Partners
           </span>
           {/* Cyan underline bar */}
-          <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mt-2 mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mt-2 mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#072533] leading-[1.2]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#032635] leading-[1.2]">
             Partnerships with leading companies across the legal technology ecosystem
           </h2>
         </div>
 
         {/* Partners Pill Badges Container */}
-        <div className="bg-white border border-[#e8e4d8] rounded-3xl p-8 sm:p-12 shadow-xs space-y-6">
+        <div className="bg-white border border-[#e4dcc9] rounded-3xl p-8 sm:p-12 shadow-xs space-y-6">
           
           {/* Row 1 (6 partners) */}
           <div className="flex flex-wrap items-center justify-center gap-3.5 sm:gap-5">
             {partnersRow1.map((partner) => (
               <div
                 key={partner.name}
-                className="bg-[#f7f4ed] hover:bg-[#8ee0f5]/20 rounded-full px-6 py-3.5 min-h-[52px] flex items-center justify-center shadow-xs border border-[#e8e4d8] hover:border-[#8ee0f5] hover:shadow-md transition-all duration-200 cursor-pointer"
+                className="bg-[#f4efe2] hover:bg-[#b4dff7]/20 rounded-full px-6 py-3.5 min-h-[52px] flex items-center justify-center shadow-xs border border-[#e4dcc9] hover:border-[#b4dff7] hover:shadow-md transition-all duration-200 cursor-pointer"
               >
                 {partner.svg}
               </div>
@@ -179,7 +179,7 @@ export default function Partners() {
             {partnersRow2.map((partner) => (
               <div
                 key={partner.name}
-                className="bg-[#f7f4ed] hover:bg-[#8ee0f5]/20 rounded-full px-6 py-3.5 min-h-[52px] flex items-center justify-center shadow-xs border border-[#e8e4d8] hover:border-[#8ee0f5] hover:shadow-md transition-all duration-200 cursor-pointer"
+                className="bg-[#f4efe2] hover:bg-[#b4dff7]/20 rounded-full px-6 py-3.5 min-h-[52px] flex items-center justify-center shadow-xs border border-[#e4dcc9] hover:border-[#b4dff7] hover:shadow-md transition-all duration-200 cursor-pointer"
               >
                 {partner.svg}
               </div>

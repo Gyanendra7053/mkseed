@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#051d28] text-slate-200 pt-16 pb-14 border-t border-white/5">
+    <footer className="bg-[#021b26] text-slate-200 pt-16 pb-14 border-t border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           
@@ -35,7 +35,7 @@ export default function Footer() {
               {/* Address */}
               <div className="flex items-start gap-3">
                 <svg
-                  className="w-4 h-4 text-[#8ee0f5] mt-1 shrink-0"
+                  className="w-4 h-4 text-[#b4dff7] mt-1 shrink-0"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -60,7 +60,7 @@ export default function Footer() {
               {/* Phone */}
               <div className="flex items-center gap-3">
                 <svg
-                  className="w-4 h-4 text-[#8ee0f5] shrink-0"
+                  className="w-4 h-4 text-[#b4dff7] shrink-0"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -74,7 +74,7 @@ export default function Footer() {
                 </svg>
                 <a
                   href="tel:+15550192834"
-                  className="text-slate-300 hover:text-[#8ee0f5] transition-colors"
+                  className="text-slate-300 hover:text-[#b4dff7] transition-colors"
                 >
                   +1 (555) 019-2834
                 </a>
@@ -83,7 +83,7 @@ export default function Footer() {
               {/* Email */}
               <div className="flex items-center gap-3">
                 <svg
-                  className="w-4 h-4 text-[#8ee0f5] shrink-0"
+                  className="w-4 h-4 text-[#b4dff7] shrink-0"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -97,7 +97,7 @@ export default function Footer() {
                 </svg>
                 <a
                   href="mailto:contact@example.com"
-                  className="text-slate-300 hover:text-[#8ee0f5] transition-colors"
+                  className="text-slate-300 hover:text-[#b4dff7] transition-colors"
                 >
                   contact@example.com
                 </a>
@@ -133,7 +133,7 @@ export default function Footer() {
 
               {/* Badge 3: Global Emblem / Accreditation */}
               <div className="bg-white rounded-md px-2.5 py-1.5 h-12 flex flex-col justify-center items-center shadow-sm min-w-[50px]">
-                <div className="flex items-center text-[#8ee0f5]">
+                <div className="flex items-center text-[#b4dff7]">
                   <svg className="w-5 h-5 text-teal-600" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                   </svg>
@@ -147,82 +147,82 @@ export default function Footer() {
 
           {/* Column 2: SOLUTIONS (col-span-3) */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-5">
+            <h3 className="text-sm font-bold tracking-wider text-[#b4dff7] uppercase mb-5">
               <Link href="/services" className="hover:underline">
                 SERVICES &amp; SOLUTIONS
               </Link>
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <Link href="#clm" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#clm" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   CLM Implementation &amp; Optimization
                 </Link>
               </li>
               <li>
-                <Link href="#migration" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#migration" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   Contract Data Migration
                 </Link>
               </li>
               <li>
-                <Link href="#abstraction" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#abstraction" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   AI Powered Contract Abstraction
                 </Link>
               </li>
               <li>
-                <Link href="#review" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#review" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   AI Assisted Contract Review
                 </Link>
               </li>
               <li>
-                <Link href="#nda" className="inline-flex items-center gap-2 text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#nda" className="inline-flex items-center gap-2 text-slate-300 hover:text-[#b4dff7] transition-colors">
                   <span>AI-Accelerated NDA Review</span>
-                  <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#8ee0f5]/25 text-[#8ee0f5] border border-[#8ee0f5]/40 leading-none">
+                  <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#b4dff7]/25 text-[#b4dff7] border border-[#b4dff7]/40 leading-none">
                     New
                   </span>
                 </Link>
               </li>
               <li>
-                <Link href="#finra" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#finra" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   FINRA Compliance Services
                 </Link>
               </li>
               <li>
-                <Link href="#aml" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#aml" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   AML Compliance
                 </Link>
               </li>
               <li>
-                <Link href="#privacy" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#privacy" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   Data Privacy &amp; AI Governance
                 </Link>
               </li>
               <li>
-                <Link href="#virtual-attorney" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#virtual-attorney" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   Virtual Attorney
                 </Link>
               </li>
               <li>
-                <Link href="#litigation" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#litigation" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   Litigation Management &amp; Support
                 </Link>
               </li>
               <li>
-                <Link href="#research" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#research" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   Legal Research
                 </Link>
               </li>
               <li>
-                <Link href="#ai-service" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#ai-service" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   Legal AI-as-a-service
                 </Link>
               </li>
               <li>
-                <Link href="#small-law" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#small-law" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   AI for Small Law Firms
                 </Link>
               </li>
               <li>
-                <Link href="#alsp" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                <Link href="#alsp" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                   Alternative legal service provider (ALSP)
                 </Link>
               </li>
@@ -233,27 +233,27 @@ export default function Footer() {
           <div className="lg:col-span-2 space-y-9">
             {/* ABOUT US */}
             <div>
-              <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-4">
+              <h3 className="text-sm font-bold tracking-wider text-[#b4dff7] uppercase mb-4">
                 ABOUT US
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="#overview" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#overview" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Overview
                   </Link>
                 </li>
                 <li>
-                  <Link href="#story" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#story" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Our story
                   </Link>
                 </li>
                 <li>
-                  <Link href="#ethos" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#ethos" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Ethos
                   </Link>
                 </li>
                 <li>
-                  <Link href="#life" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#life" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Life at M&amp;K Seed Global
                   </Link>
                 </li>
@@ -262,29 +262,29 @@ export default function Footer() {
 
             {/* INDUSTRIES */}
             <div>
-              <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-4">
+              <h3 className="text-sm font-bold tracking-wider text-[#b4dff7] uppercase mb-4">
                 <Link href="/industries" className="hover:underline">
                   INDUSTRIES
                 </Link>
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="#automotive" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#automotive" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Automotive
                   </Link>
                 </li>
                 <li>
-                  <Link href="#private-equity" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#private-equity" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Private Equity
                   </Link>
                 </li>
                 <li>
-                  <Link href="#investment-banks" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#investment-banks" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Investment Banks
                   </Link>
                 </li>
                 <li>
-                  <Link href="#tech-it" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="#tech-it" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Technology &amp; IT
                   </Link>
                 </li>
@@ -296,11 +296,11 @@ export default function Footer() {
           <div className="lg:col-span-3 space-y-7">
             {/* PRODUCTS */}
             <div>
-              <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-3">
+              <h3 className="text-sm font-bold tracking-wider text-[#b4dff7] uppercase mb-3">
                 PRODUCTS
               </h3>
               <p className="text-sm text-slate-300 leading-snug">
-                <Link href="#pe-nda" className="hover:text-[#8ee0f5] transition-colors">
+                <Link href="#pe-nda" className="hover:text-[#b4dff7] transition-colors">
                   AI-powered NDA automation platform for Private Equity (PE) firms
                 </Link>
               </p>
@@ -308,29 +308,29 @@ export default function Footer() {
 
             {/* RESOURCES */}
             <div>
-              <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-3">
+              <h3 className="text-sm font-bold tracking-wider text-[#b4dff7] uppercase mb-3">
                 <Link href="/insights" className="hover:underline">
                   RESOURCES &amp; INSIGHTS
                 </Link>
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="/blogs" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/blogs" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Blogs
                   </Link>
                 </li>
                 <li>
-                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Case studies
                   </Link>
                 </li>
                 <li>
-                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/insights#articles-feed" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     News
                   </Link>
                 </li>
                 <li>
-                  <Link href="/insights#calculator-section" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/insights#calculator-section" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     NDA cost savings calculator
                   </Link>
                 </li>
@@ -339,17 +339,17 @@ export default function Footer() {
 
             {/* OTHER LINKS */}
             <div id="careers" className="scroll-mt-20">
-              <h3 className="text-sm font-bold tracking-wider text-[#8ee0f5] uppercase mb-3">
+              <h3 className="text-sm font-bold tracking-wider text-[#b4dff7] uppercase mb-3">
                 OTHER LINKS
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="/contact" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/contact" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Contact us
                   </Link>
                 </li>
                 <li>
-                  <Link href="/careers" className="text-slate-300 hover:text-[#8ee0f5] transition-colors">
+                  <Link href="/careers" className="text-slate-300 hover:text-[#b4dff7] transition-colors">
                     Careers
                   </Link>
                 </li>
@@ -365,7 +365,7 @@ export default function Footer() {
                 {/* LinkedIn */}
                 <a
                   href="#linkedin"
-                  className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#8ee0f5] text-slate-300 hover:text-[#072533] flex items-center justify-center transition-colors shadow-sm"
+                  className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#b4dff7] text-slate-300 hover:text-[#032635] flex items-center justify-center transition-colors shadow-sm"
                   aria-label="LinkedIn"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -376,7 +376,7 @@ export default function Footer() {
                 {/* YouTube */}
                 <a
                   href="#youtube"
-                  className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#8ee0f5] text-slate-300 hover:text-[#072533] flex items-center justify-center transition-colors shadow-sm"
+                  className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#b4dff7] text-slate-300 hover:text-[#032635] flex items-center justify-center transition-colors shadow-sm"
                   aria-label="YouTube"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -387,7 +387,7 @@ export default function Footer() {
                 {/* X (formerly Twitter) */}
                 <a
                   href="#twitter"
-                  className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#8ee0f5] text-slate-300 hover:text-[#072533] flex items-center justify-center transition-colors shadow-sm"
+                  className="w-8 h-8 rounded-lg bg-slate-800/80 hover:bg-[#b4dff7] text-slate-300 hover:text-[#032635] flex items-center justify-center transition-colors shadow-sm"
                   aria-label="X (Twitter)"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">

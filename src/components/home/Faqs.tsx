@@ -54,18 +54,18 @@ export default function Faqs() {
   ];
 
   return (
-    <section className="bg-[#f7f4ed] py-20 sm:py-24 border-t border-[#e8e4d8]">
+    <section className="bg-[#f4efe2] py-20 sm:py-24 border-t border-[#e4dcc9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Eyebrow & Headline */}
         <div className="max-w-4xl mb-12">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#032635]/60 block">
             FAQs
           </span>
           {/* Cyan underline bar */}
-          <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mt-2 mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mt-2 mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#072533] leading-[1.2]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-[#032635] leading-[1.2]">
             Common questions about working with M&amp;K Seed Global
           </h2>
         </div>
@@ -82,17 +82,17 @@ export default function Faqs() {
                 <div
                   key={faq.id}
                   onClick={() => toggleFaq(faq.id)}
-                  className={`bg-white hover:bg-[#faf7ee] transition-all duration-200 border border-[#e8e4d8] shadow-xs cursor-pointer ${
-                    isOpen ? "rounded-3xl p-6 sm:p-7 border-[#8ee0f5]/80 shadow-md" : "rounded-full px-6 sm:px-7 py-4 sm:py-5"
+                  className={`bg-white hover:bg-[#faf7ef] transition-all duration-200 border border-[#e4dcc9] shadow-xs cursor-pointer ${
+                    isOpen ? "rounded-3xl p-6 sm:p-7 border-[#b4dff7]/80 shadow-md" : "rounded-full px-6 sm:px-7 py-4 sm:py-5"
                   }`}
                 >
                   <div className="flex items-center justify-between gap-4">
-                    <span className="text-sm sm:text-[15px] font-bold text-[#072533] leading-snug">
+                    <span className="text-sm sm:text-[15px] font-bold text-[#032635] leading-snug">
                       {faq.question}
                     </span>
                     <div
                       className={`w-7 h-7 rounded-full bg-slate-100 flex items-center justify-center text-slate-700 font-bold text-sm shrink-0 transition-transform duration-200 ${
-                        isOpen ? "rotate-45 bg-[#8ee0f5] text-[#072533]" : ""
+                        isOpen ? "rotate-45 bg-[#b4dff7] text-[#032635]" : ""
                       }`}
                     >
                       +
@@ -100,7 +100,7 @@ export default function Faqs() {
                   </div>
 
                   {isOpen && (
-                    <div className="mt-3.5 pt-3.5 border-t border-[#e8e4d8] text-sm sm:text-[14.5px] text-slate-600 leading-relaxed font-normal">
+                    <div className="mt-3.5 pt-3.5 border-t border-[#e4dcc9] text-sm sm:text-[14.5px] text-slate-600 leading-relaxed font-normal">
                       {faq.answer}
                     </div>
                   )}
@@ -118,17 +118,17 @@ export default function Faqs() {
                 <div
                   key={faq.id}
                   onClick={() => toggleFaq(faq.id)}
-                  className={`bg-white hover:bg-[#faf7ee] transition-all duration-200 border border-[#e8e4d8] shadow-xs cursor-pointer ${
-                    isOpen ? "rounded-3xl p-6 sm:p-7 border-[#8ee0f5]/80 shadow-md" : "rounded-full px-6 sm:px-7 py-4 sm:py-5"
+                  className={`bg-white hover:bg-[#faf7ef] transition-all duration-200 border border-[#e4dcc9] shadow-xs cursor-pointer ${
+                    isOpen ? "rounded-3xl p-6 sm:p-7 border-[#b4dff7]/80 shadow-md" : "rounded-full px-6 sm:px-7 py-4 sm:py-5"
                   }`}
                 >
                   <div className="flex items-center justify-between gap-4">
-                    <span className="text-sm sm:text-[15px] font-bold text-[#072533] leading-snug">
+                    <span className="text-sm sm:text-[15px] font-bold text-[#032635] leading-snug">
                       {faq.question}
                     </span>
                     <div
                       className={`w-7 h-7 rounded-full bg-slate-100 flex items-center justify-center text-slate-700 font-bold text-sm shrink-0 transition-transform duration-200 ${
-                        isOpen ? "rotate-45 bg-[#8ee0f5] text-[#072533]" : ""
+                        isOpen ? "rotate-45 bg-[#b4dff7] text-[#032635]" : ""
                       }`}
                     >
                       +
@@ -136,7 +136,7 @@ export default function Faqs() {
                   </div>
 
                   {isOpen && (
-                    <div className="mt-3.5 pt-3.5 border-t border-[#e8e4d8] text-sm sm:text-[14.5px] text-slate-600 leading-relaxed font-normal">
+                    <div className="mt-3.5 pt-3.5 border-t border-[#e4dcc9] text-sm sm:text-[14.5px] text-slate-600 leading-relaxed font-normal">
                       {faq.answer}
                     </div>
                   )}

@@ -100,17 +100,17 @@ export default function InsightsFeed() {
       : articles.filter((a) => a.category === selectedCategory);
 
   return (
-    <section id="articles-feed" className="bg-[#f7f4ed] py-20 sm:py-28 border-b border-[#e8e4d8] scroll-mt-20">
+    <section id="articles-feed" className="bg-[#f4efe2] py-20 sm:py-28 border-b border-[#e4dcc9] scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="max-w-4xl mb-12 sm:mb-16">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#072533]/60 block mb-2">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#032635]/60 block mb-2">
             Research &amp; Analysis
           </span>
-          <div className="w-12 h-1 bg-[#8ee0f5] rounded-full mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-[#072533] tracking-tight leading-[1.18]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-[#032635] tracking-tight leading-[1.18]">
             Latest research, strategic insights, and practical playbooks
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -119,7 +119,7 @@ export default function InsightsFeed() {
         </div>
 
         {/* Filter Category Tabs */}
-        <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-10 pb-4 border-b border-[#e8e4d8]">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-10 pb-4 border-b border-[#e4dcc9]">
           {categories.map((cat) => {
             const count =
               cat === "All"
@@ -134,14 +134,14 @@ export default function InsightsFeed() {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all flex items-center gap-2 cursor-pointer ${
                   isActive
-                    ? "bg-[#072533] text-white shadow-sm"
-                    : "bg-white text-[#072533] hover:bg-white/80 border border-[#e8e4d8]"
+                    ? "bg-[#032635] text-white shadow-sm"
+                    : "bg-white text-[#032635] hover:bg-white/80 border border-[#e4dcc9]"
                 }`}
               >
                 <span>{cat}</span>
                 <span
                   className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${
-                    isActive ? "bg-white/20 text-[#8ee0f5]" : "bg-[#f7f4ed] text-slate-600"
+                    isActive ? "bg-white/20 text-[#b4dff7]" : "bg-[#f4efe2] text-slate-600"
                   }`}
                 >
                   {count}
@@ -156,12 +156,12 @@ export default function InsightsFeed() {
           {filteredArticles.map((article) => (
             <div
               key={article.id}
-              className="bg-white rounded-3xl p-7 sm:p-8 border border-[#e8e4d8] hover:border-[#8ee0f5] shadow-xs hover:shadow-xl transition-all duration-200 flex flex-col justify-between group"
+              className="bg-white rounded-3xl p-7 sm:p-8 border border-[#e4dcc9] hover:border-[#b4dff7] shadow-xs hover:shadow-xl transition-all duration-200 flex flex-col justify-between group"
             >
               <div>
                 {/* Meta row */}
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#f7f4ed] text-[#072533] border border-[#e8e4d8]">
+                  <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#f4efe2] text-[#032635] border border-[#e4dcc9]">
                     {article.category}
                   </span>
                   <span className="text-xs text-slate-400 font-medium">
@@ -170,7 +170,7 @@ export default function InsightsFeed() {
                 </div>
 
                 {/* Title */}
-                <h3 className="text-xl font-bold text-[#072533] group-hover:text-[#0c445c] transition-colors leading-snug mt-2">
+                <h3 className="text-xl font-bold text-[#032635] group-hover:text-[#08435c] transition-colors leading-snug mt-2">
                   {article.title}
                 </h3>
 
@@ -184,12 +184,12 @@ export default function InsightsFeed() {
               <div className="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between">
                 <div>
                   <p className="text-[11px] text-slate-400 font-medium">{article.date}</p>
-                  <p className="text-xs font-semibold text-[#072533]">{article.author}</p>
+                  <p className="text-xs font-semibold text-[#032635]">{article.author}</p>
                 </div>
 
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#072533] group-hover:text-[#ea580c] transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#032635] group-hover:text-[#08435c] transition-colors"
                 >
                   <span>Read Brief</span>
                   <span className="transition-transform group-hover:translate-x-1">→</span>

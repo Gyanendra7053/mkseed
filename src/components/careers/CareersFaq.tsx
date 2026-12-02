@@ -41,9 +41,9 @@ export default function CareersFaq() {
           <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-600 block mb-2">
             FAQs
           </span>
-          <div className="w-12 h-1 bg-[#ea580c] rounded-full mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#072533] leading-[1.2]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#032635] leading-[1.2]">
             Have questions? We&apos;ve got answers.
           </h2>
         </div>
@@ -63,8 +63,8 @@ export default function CareersFaq() {
                   key={idx}
                   className={`border transition-all duration-200 overflow-hidden ${
                     isOpen
-                      ? "rounded-2xl border-slate-300 bg-[#f1f5f9] shadow-sm"
-                      : "rounded-full border-slate-200 bg-[#f1f5f9] hover:bg-[#e9edf2]"
+                      ? "rounded-2xl border-slate-300 bg-[#f4efe2] shadow-sm"
+                      : "rounded-full border-slate-200 bg-[#f4efe2] hover:bg-[#ebe4d2]"
                   }`}
                 >
                   <button
@@ -72,12 +72,12 @@ export default function CareersFaq() {
                     onClick={() => toggleFaq(idx)}
                     className="w-full text-left py-4 px-6 sm:px-7 flex items-center justify-between gap-4 cursor-pointer"
                   >
-                    <span className="text-sm sm:text-[15px] font-bold text-[#072533] leading-snug">
+                    <span className="text-sm sm:text-[15px] font-bold text-[#032635] leading-snug">
                       {item.q}
                     </span>
                     <span
                       className={`w-7 h-7 rounded-full bg-white flex items-center justify-center shrink-0 text-slate-700 text-sm font-bold shadow-xs transition-transform duration-200 ${
-                        isOpen ? "rotate-45 text-[#ea580c]" : ""
+                        isOpen ? "rotate-45 text-[#032635] bg-[#b4dff7]" : ""
                       }`}
                     >
                       +
@@ -106,8 +106,8 @@ export default function CareersFaq() {
                   key={idx}
                   className={`border transition-all duration-200 overflow-hidden ${
                     isOpen
-                      ? "rounded-2xl border-slate-300 bg-[#f1f5f9] shadow-sm"
-                      : "rounded-full border-slate-200 bg-[#f1f5f9] hover:bg-[#e9edf2]"
+                      ? "rounded-2xl border-slate-300 bg-[#f4efe2] shadow-sm"
+                      : "rounded-full border-slate-200 bg-[#f4efe2] hover:bg-[#ebe4d2]"
                   }`}
                 >
                   <button
@@ -115,12 +115,12 @@ export default function CareersFaq() {
                     onClick={() => toggleFaq(idx)}
                     className="w-full text-left py-4 px-6 sm:px-7 flex items-center justify-between gap-4 cursor-pointer"
                   >
-                    <span className="text-sm sm:text-[15px] font-bold text-[#072533] leading-snug">
+                    <span className="text-sm sm:text-[15px] font-bold text-[#032635] leading-snug">
                       {item.q}
                     </span>
                     <span
                       className={`w-7 h-7 rounded-full bg-white flex items-center justify-center shrink-0 text-slate-700 text-sm font-bold shadow-xs transition-transform duration-200 ${
-                        isOpen ? "rotate-45 text-[#ea580c]" : ""
+                        isOpen ? "rotate-45 text-[#032635] bg-[#b4dff7]" : ""
                       }`}
                     >
                       +

@@ -78,25 +78,25 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="relative min-h-[calc(100vh-80px)] bg-[#072533] text-white overflow-hidden py-12 sm:py-16 lg:py-20">
+    <section className="relative min-h-[calc(100vh-80px)] bg-[#032635] text-white overflow-hidden py-12 sm:py-16 lg:py-20">
       {/* Decorative organic background curved shapes */}
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none">
         <svg
-          className="absolute -top-32 -right-40 w-[680px] h-[680px] text-[#051c27] opacity-60"
+          className="absolute -top-32 -right-40 w-[680px] h-[680px] text-[#021b26] opacity-60"
           viewBox="0 0 600 600"
           fill="currentColor"
         >
           <path d="M300,50 C450,20 560,140 540,300 C520,460 400,570 250,540 C100,510 30,390 50,240 C70,90 150,80 300,50 Z" />
         </svg>
         <svg
-          className="absolute top-1/2 -right-20 w-[500px] h-[500px] text-[#0c3549] opacity-40 blur-2xl"
+          className="absolute top-1/2 -right-20 w-[500px] h-[500px] text-[#053347] opacity-40 blur-2xl"
           viewBox="0 0 600 600"
           fill="currentColor"
         >
           <circle cx="300" cy="300" r="280" />
         </svg>
         <svg
-          className="absolute -bottom-24 -left-32 w-[600px] h-[600px] text-[#041620] opacity-70"
+          className="absolute -bottom-24 -left-32 w-[600px] h-[600px] text-[#021b26] opacity-70"
           viewBox="0 0 600 600"
           fill="currentColor"
         >
@@ -113,14 +113,14 @@ export default function ContactSection() {
             {/* 6 Trust Badges Row */}
             <div className="flex items-center flex-wrap gap-2 sm:gap-2.5 mb-8">
               {/* 1. Clutch Hexagon */}
-              <div className="bg-[#0b2d45] border border-cyan-400/40 rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[58px] h-[48px] text-center">
+              <div className="bg-[#032635] border border-[#b4dff7]/40 rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[58px] h-[48px] text-center">
                 <span className="text-[7px] text-slate-300 font-bold uppercase tracking-tight leading-none">
                   TOP PROVIDER
                 </span>
                 <span className="text-[10px] font-black tracking-tight text-white leading-tight">
                   Clutch
                 </span>
-                <div className="flex text-[#f7941d] text-[6.5px] leading-none mt-0.5">
+                <div className="flex text-[#b4dff7] text-[6.5px] leading-none mt-0.5">
                   ★★★★★
                 </div>
               </div>
@@ -130,23 +130,23 @@ export default function ContactSection() {
                 <span className="text-[7.5px] font-extrabold tracking-wider text-slate-800 uppercase leading-none">
                   EXCELLENT
                 </span>
-                <div className="flex text-[#f59e0b] text-[8px] leading-tight my-0.5">
+                <div className="flex text-[#032635] text-[8px] leading-tight my-0.5">
                   ★★★★★
                 </div>
-                <span className="text-[8px] font-bold text-[#f59e0b] leading-none">
+                <span className="text-[8px] font-bold text-[#08435c] leading-none">
                   GoodFirms
                 </span>
               </div>
 
               {/* 3. Best Performer 2026 */}
-              <div className="bg-[#0a3554] border border-sky-400/50 rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[62px] h-[48px] text-center">
+              <div className="bg-[#053347] border border-sky-400/50 rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[62px] h-[48px] text-center">
                 <span className="text-[6.5px] font-bold text-sky-300 uppercase tracking-tight leading-none">
                   SourceForge
                 </span>
                 <span className="text-[7.5px] font-extrabold text-white leading-tight mt-0.5">
                   Best Performer
                 </span>
-                <span className="text-[7px] font-semibold text-amber-300 leading-none mt-0.5">
+                <span className="text-[7px] font-semibold text-[#b4dff7] leading-none mt-0.5">
                   2026
                 </span>
               </div>
@@ -156,7 +156,7 @@ export default function ContactSection() {
                 <span className="text-[7.5px] font-black text-slate-900 leading-none">
                   Inc. Power Partner
                 </span>
-                <span className="text-[7px] font-bold text-[#f7941d] leading-none mt-0.5">
+                <span className="text-[7px] font-bold text-[#08435c] leading-none mt-0.5">
                   2026
                 </span>
                 <span className="text-[6.5px] font-medium text-slate-500 leading-none mt-0.5">
@@ -165,34 +165,34 @@ export default function ContactSection() {
               </div>
 
               {/* 5. Supporting Sponsor MMW */}
-              <div className="bg-[#fffcf3] border border-amber-400/80 rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[64px] h-[48px] text-center">
-                <span className="text-[6px] font-bold text-amber-800 uppercase leading-none">
+              <div className="bg-[#f4efe2] border border-[#b4dff7] rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[64px] h-[48px] text-center">
+                <span className="text-[6px] font-bold text-[#032635] uppercase leading-none">
                   Supporting Sponsor
                 </span>
-                <span className="text-[11px] font-black text-[#072533] leading-tight my-0.5">
+                <span className="text-[11px] font-black text-[#032635] leading-tight my-0.5">
                   MMW
                 </span>
-                <span className="text-[6.5px] font-bold text-amber-600 leading-none">
+                <span className="text-[6.5px] font-bold text-[#08435c] leading-none">
                   2026
                 </span>
               </div>
 
               {/* 6. Tech Breakthrough Awards */}
-              <div className="bg-[#073552] border border-sky-300/60 rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[74px] h-[48px] text-center">
+              <div className="bg-[#053347] border border-sky-300/60 rounded-lg px-2 py-1 shadow-sm flex flex-col items-center justify-center min-w-[74px] h-[48px] text-center">
                 <span className="text-[6px] font-black text-sky-200 tracking-wider uppercase leading-none">
                   TECH
                 </span>
                 <span className="text-[5.5px] font-bold text-white uppercase leading-none mt-0.5">
                   BREAKTHROUGH
                 </span>
-                <span className="text-[6.5px] font-extrabold text-[#f7941d] leading-none mt-0.5">
+                <span className="text-[6.5px] font-extrabold text-[#b4dff7] leading-none mt-0.5">
                   AWARDS 2026
                 </span>
               </div>
             </div>
 
             {/* Headline */}
-            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#f7941d] leading-[1.15]">
+            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#b4dff7] leading-[1.15]">
               Contact Mk seed
             </h1>
 
@@ -207,7 +207,7 @@ export default function ContactSection() {
                 
                 {/* Metric 1 */}
                 <div className="sm:pr-5 flex flex-col justify-center">
-                  <span className="text-3xl sm:text-4xl font-black text-[#f7941d] tracking-tight">
+                  <span className="text-3xl sm:text-4xl font-black text-[#b4dff7] tracking-tight">
                     20+
                   </span>
                   <span className="text-xs sm:text-[13px] text-slate-300 font-medium leading-snug mt-2">
@@ -217,7 +217,7 @@ export default function ContactSection() {
 
                 {/* Metric 2 */}
                 <div className="pt-6 sm:pt-0 sm:px-5 flex flex-col justify-center">
-                  <span className="text-3xl sm:text-4xl font-black text-[#f7941d] tracking-tight">
+                  <span className="text-3xl sm:text-4xl font-black text-[#b4dff7] tracking-tight">
                     90%
                   </span>
                   <span className="text-xs sm:text-[13px] text-slate-300 font-medium leading-snug mt-2">
@@ -227,7 +227,7 @@ export default function ContactSection() {
 
                 {/* Metric 3 */}
                 <div className="pt-6 sm:pt-0 sm:pl-5 flex flex-col justify-center">
-                  <span className="text-3xl sm:text-4xl font-black text-[#f7941d] tracking-tight">
+                  <span className="text-3xl sm:text-4xl font-black text-[#b4dff7] tracking-tight">
                     50%
                   </span>
                   <span className="text-xs sm:text-[13px] text-slate-300 font-medium leading-snug mt-2">
@@ -259,7 +259,7 @@ export default function ContactSection() {
                   <button
                     type="button"
                     onClick={handleReset}
-                    className="inline-flex items-center justify-center px-6 py-2.5 rounded-xl bg-[#f7941d] hover:bg-[#ea8714] text-slate-900 font-bold text-sm shadow-md transition-all active:scale-98"
+                    className="inline-flex items-center justify-center px-6 py-2.5 rounded-xl bg-[#b4dff7] hover:bg-[#cbe9fa] text-[#032635] font-bold text-sm shadow-md transition-all active:scale-98"
                   >
                     Send another inquiry
                   </button>
@@ -273,7 +273,7 @@ export default function ContactSection() {
                     <button
                       type="button"
                       onClick={() => setDropdownOpen(!dropdownOpen)}
-                      className="w-full flex items-center justify-between px-4 py-3.5 rounded-xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-sm font-medium transition focus:outline-none focus:ring-2 focus:ring-[#f7941d]/30"
+                      className="w-full flex items-center justify-between px-4 py-3.5 rounded-xl border border-slate-200 bg-white hover:border-slate-300 text-slate-700 text-sm font-medium transition focus:outline-none focus:ring-2 focus:ring-[#b4dff7]/50"
                       aria-haspopup="listbox"
                       aria-expanded={dropdownOpen}
                     >
@@ -306,7 +306,7 @@ export default function ContactSection() {
                               }}
                               className="w-full text-left px-4 py-2.5 text-sm text-slate-200 hover:bg-[#1a202c] hover:text-white flex items-center gap-2 transition-colors"
                             >
-                              <span className="w-4 text-[#f7941d] font-bold text-xs">
+                              <span className="w-4 text-[#b4dff7] font-bold text-xs">
                                 {isSelected ? "✓" : ""}
                               </span>
                               <span className={isSelected ? "font-bold text-white" : ""}>
@@ -327,7 +327,7 @@ export default function ContactSection() {
                         placeholder="Full Name"
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#f7941d] focus:ring-2 focus:ring-[#f7941d]/20 transition"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#032635] focus:ring-2 focus:ring-[#b4dff7]/50 transition"
                       />
                     </div>
                     <div>
@@ -337,7 +337,7 @@ export default function ContactSection() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         required
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#f7941d] focus:ring-2 focus:ring-[#f7941d]/20 transition"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#032635] focus:ring-2 focus:ring-[#b4dff7]/50 transition"
                       />
                     </div>
                   </div>
@@ -354,7 +354,7 @@ export default function ContactSection() {
                         value={companyName}
                         onChange={(e) => setCompanyName(e.target.value)}
                         required
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#f7941d] focus:ring-2 focus:ring-[#f7941d]/20 transition"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#032635] focus:ring-2 focus:ring-[#b4dff7]/50 transition"
                       />
                     </div>
                     <div>
@@ -366,7 +366,7 @@ export default function ContactSection() {
                         placeholder="+1 (555) 000-0000"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#f7941d] focus:ring-2 focus:ring-[#f7941d]/20 transition"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#032635] focus:ring-2 focus:ring-[#b4dff7]/50 transition"
                       />
                     </div>
                   </div>
@@ -381,7 +381,7 @@ export default function ContactSection() {
                       placeholder="Tell us what you are looking to solve or improve....."
                       value={description}
                       onChange={(e) => setDescription(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#f7941d] focus:ring-2 focus:ring-[#f7941d]/20 transition resize-y"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:border-[#032635] focus:ring-2 focus:ring-[#b4dff7]/50 transition resize-y"
                     />
                   </div>
 
@@ -445,11 +445,11 @@ export default function ContactSection() {
                         type="checkbox"
                         checked={agreed}
                         onChange={(e) => setAgreed(e.target.checked)}
-                        className="mt-0.5 w-4 h-4 rounded border-slate-300 accent-[#f7941d] cursor-pointer"
+                        className="mt-0.5 w-4 h-4 rounded border-slate-300 accent-[#032635] cursor-pointer"
                       />
                       <span>
                         I agree to receive occasional emails from Mk seed with content, company, and solutions updates. To learn how we handle your data, read our{" "}
-                        <Link href="#privacy" className="text-[#f7941d] hover:underline font-medium">
+                        <Link href="#privacy" className="text-[#08435c] hover:underline font-medium">
                           Privacy Policy
                         </Link>
                         .
@@ -462,7 +462,7 @@ export default function ContactSection() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full sm:w-auto min-w-[200px] px-10 py-3 rounded-xl bg-[#f7941d] hover:bg-[#ea8714] text-slate-900 font-bold text-sm tracking-wide shadow-md hover:shadow-lg transition-all active:scale-98 disabled:opacity-70 disabled:cursor-not-allowed"
+                      className="w-full sm:w-auto min-w-[200px] px-10 py-3 rounded-xl bg-[#b4dff7] hover:bg-[#cbe9fa] text-[#032635] font-bold text-sm tracking-wide shadow-md hover:shadow-lg transition-all active:scale-98 disabled:opacity-70 disabled:cursor-not-allowed"
                     >
                       {isSubmitting ? "Submitting..." : "Submit"}
                     </button>
@@ -483,7 +483,7 @@ export default function ContactSection() {
           type="button"
           onClick={() => setChatOpen(!chatOpen)}
           aria-label="Open chat assistant"
-          className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#f7941d] hover:bg-[#ea8714] text-white flex items-center justify-center shadow-2xl hover:scale-105 active:scale-95 transition-all group"
+          className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#b4dff7] hover:bg-[#cbe9fa] text-[#032635] flex items-center justify-center shadow-2xl hover:scale-105 active:scale-95 transition-all group"
         >
           {chatOpen ? (
             <svg className="w-6 h-6 text-slate-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
@@ -491,7 +491,7 @@ export default function ContactSection() {
             </svg>
           ) : (
             <svg
-              className="w-6 h-6 sm:w-7 sm:h-7 text-white drop-shadow-sm group-hover:scale-110 transition-transform"
+              className="w-6 h-6 sm:w-7 sm:h-7 text-[#032635] drop-shadow-sm group-hover:scale-110 transition-transform"
               viewBox="0 0 24 24"
               fill="currentColor"
             >
@@ -504,7 +504,7 @@ export default function ContactSection() {
         {chatOpen && (
           <div className="absolute bottom-16 right-0 w-80 sm:w-88 bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 text-slate-800 animate-in fade-in slide-in-from-bottom-3 duration-200">
             <div className="flex items-center gap-3 border-b border-slate-100 pb-3">
-              <div className="w-9 h-9 rounded-full bg-[#f7941d] text-slate-900 font-black flex items-center justify-center text-xs shadow-sm">
+              <div className="w-9 h-9 rounded-full bg-[#b4dff7] text-[#032635] font-black flex items-center justify-center text-xs shadow-sm">
                 MK
               </div>
               <div>
@@ -521,7 +521,7 @@ export default function ContactSection() {
               <span className="text-slate-400">Typical reply: &lt; 15 mins</span>
               <a
                 href="mailto:contact@example.com"
-                className="text-[#f7941d] font-bold hover:underline"
+                className="text-[#08435c] font-bold hover:underline"
               >
                 contact@example.com
               </a>

@@ -8,7 +8,7 @@ export default function CareersValues() {
         "We earn confidence by taking ownership, staying accountable, and following through on the commitments people rely on.",
       icon: (
         <svg
-          className="w-6 h-6 text-[#ea580c]"
+          className="w-6 h-6 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -30,7 +30,7 @@ export default function CareersValues() {
         "We make communication simple, transparent, and useful, so clients, colleagues, and communities can move forward with confidence.",
       icon: (
         <svg
-          className="w-6 h-6 text-[#ea580c]"
+          className="w-6 h-6 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -53,7 +53,7 @@ export default function CareersValues() {
         "We choose what is right with empathy, ethics, and care, especially when the details matter and the stakes are high.",
       icon: (
         <svg
-          className="w-6 h-6 text-[#ea580c]"
+          className="w-6 h-6 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -73,7 +73,7 @@ export default function CareersValues() {
         "We stay close to people, priorities, and changing needs, working collaboratively and adapting without losing focus.",
       icon: (
         <svg
-          className="w-6 h-6 text-[#ea580c]"
+          className="w-6 h-6 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -94,7 +94,7 @@ export default function CareersValues() {
         "We support people with knowledge, encouragement, and opportunity, helping them contribute meaningfully and grow with confidence.",
       icon: (
         <svg
-          className="w-6 h-6 text-[#ea580c]"
+          className="w-6 h-6 text-[#032635]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -112,7 +112,7 @@ export default function CareersValues() {
   ];
 
   return (
-    <section className="bg-[#edf4fa] py-16 sm:py-24 border-b border-slate-200/80">
+    <section className="bg-[#f4efe2] py-16 sm:py-24 border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Eyebrow & Headline */}
@@ -120,9 +120,9 @@ export default function CareersValues() {
           <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-600 block mb-2">
             Values and philosophy
           </span>
-          <div className="w-12 h-1 bg-[#ea580c] rounded-full mb-4" />
+          <div className="w-12 h-1 bg-[#b4dff7] rounded-full mb-4" />
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#072533] leading-[1.2]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-[#032635] leading-[1.2]">
             What we stand for shows up in how we work
           </h2>
 
@@ -142,10 +142,10 @@ export default function CareersValues() {
                 className="bg-white rounded-2xl p-7 sm:p-9 border border-slate-200/80 shadow-xs hover:shadow-md transition-shadow duration-200 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-12 h-12 rounded-xl border-2 border-[#ea580c] flex items-center justify-center mb-5 bg-[#fff7ed]">
+                  <div className="w-12 h-12 rounded-xl border-2 border-[#032635] flex items-center justify-center mb-5 bg-[#e4f3fc]">
                     {card.icon}
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-[#072533] tracking-tight mb-2.5">
+                  <h3 className="text-xl sm:text-2xl font-bold text-[#032635] tracking-tight mb-2.5">
                     {card.title}
                   </h3>
                   <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
@@ -164,10 +164,10 @@ export default function CareersValues() {
                 className="bg-white rounded-2xl p-7 sm:p-9 border border-slate-200/80 shadow-xs hover:shadow-md transition-shadow duration-200 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-12 h-12 rounded-xl border-2 border-[#ea580c] flex items-center justify-center mb-5 bg-[#fff7ed]">
+                  <div className="w-12 h-12 rounded-xl border-2 border-[#032635] flex items-center justify-center mb-5 bg-[#e4f3fc]">
                     {card.icon}
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-[#072533] tracking-tight mb-2.5">
+                  <h3 className="text-xl sm:text-2xl font-bold text-[#032635] tracking-tight mb-2.5">
                     {card.title}
                   </h3>
                   <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed">

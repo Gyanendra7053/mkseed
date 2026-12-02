@@ -10,29 +10,29 @@ export default function AnnouncementBar() {
         </span>
         <Link
           href="/contact"
-          className="inline-flex items-center px-3.5 py-0.5 rounded-full bg-[#8ee0f5] text-[#051d28] font-bold text-[11px] hover:bg-[#a5eaf9] transition shadow-sm"
+          className="inline-flex items-center px-3.5 py-0.5 rounded-full bg-[#b4dff7] text-[#021b26] font-bold text-[11px] hover:bg-[#cbe9fa] transition shadow-sm"
         >
           Read more
         </Link>
       </div>
 
       {/* Balanced Separator */}
-      <span className="text-[#8ee0f5] font-bold mx-8 sm:mx-12 select-none">•</span>
+      <span className="text-[#b4dff7] font-bold mx-8 sm:mx-12 select-none">•</span>
 
       {/* Milestone highlight without "21 Years of" */}
       <div className="inline-flex items-center gap-2">
-        <span className="text-cyan-200 font-semibold tracking-wide text-xs">
+        <span className="text-[#b4dff7] font-semibold tracking-wide text-xs">
           Celebrating Legal Excellence, Innovation, &amp; Trust.
         </span>
       </div>
 
       {/* Balanced Trailing Separator */}
-      <span className="text-[#8ee0f5] font-bold mx-8 sm:mx-12 select-none">•</span>
+      <span className="text-[#b4dff7] font-bold mx-8 sm:mx-12 select-none">•</span>
     </div>
   );
 
   return (
-    <div className="bg-[#051d28] text-white text-xs border-b border-white/10 relative z-30 overflow-hidden py-2.5">
+    <div className="bg-[#021b26] text-white text-xs border-b border-white/10 relative z-30 overflow-hidden py-2.5">
       <style>{`
         @keyframes tickerScroll {
           0% {
